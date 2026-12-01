@@ -12,7 +12,7 @@ StepFree NYC runs **100% on-device** with zero custom backend: a pre-built step-
                                                                         ▼
 [Expo Router UI + Accessibility (app/)] ◄──► [Trip Guard (replan.ts)] ◄── [State-Space Dijkstra (src/routing)]
    │                                                                        ▲
-   ├──► [Google Maps Platform: Map SDK, Places (New), Walking Directions]   │
+   ├──► [Maps & Routing UI: Keyless Leaflet/CARTO/Photon/OSRM (or Google Maps if key set)]   │
    └──► [ReportsStore: Local AsyncStorage default | Firestore REST optional]
 ```
 

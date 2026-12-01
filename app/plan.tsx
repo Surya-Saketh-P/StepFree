@@ -244,7 +244,7 @@ export default function PlanScreen() {
 
         {keyless && (
           <Text style={styles.keylessNote}>
-            Station-name search active (add Google Maps key for street addresses).
+            NYC accessible stations + OpenStreetMap street search active.
           </Text>
         )}
       </View>

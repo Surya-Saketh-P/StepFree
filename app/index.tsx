@@ -10,15 +10,16 @@ import {
   Text,
   View,
 } from 'react-native';
-import MapView, { Marker, PROVIDER_GOOGLE, type Region } from 'react-native-maps';
+import type { Region } from 'react-native-maps';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { BUNDLED_GRAPH } from '@/routing/bundledGraph';
+import { BUNDLED_GRAPH, BUNDLED_GRAPH_INDEX } from '@/routing/bundledGraph';
 import { MIDTOWN_MANHATTAN_REGION } from '@/routing/constants';
 import { haversineMeters } from '@/routing/graph';
 import { useStepFreeStore } from '@/state/store';
 import { BigButton } from '@/ui/BigButton';
 import { LineBullet } from '@/ui/LineBullet';
 import { StatusChip } from '@/ui/StatusChip';
+import { SubwayMap, type MapMarkerItem, type SubwayMapHandle } from '@/ui/SubwayMap';
 import { COLORS, SPACING, TOUCH_TARGET, TYPOGRAPHY } from '@/ui/theme';
 import { useReduceMotion } from '@/ui/useReduceMotion';
 import type { Station, StationStatus } from '@/types';
@@ -33,7 +34,7 @@ function statusMarkerLabel(name: string, status: StationStatus): string {
 
 export default function HomeScreen() {
   const router = useRouter();
-  const mapRef = useRef<MapView | null>(null);
+  const mapRef = useRef<SubwayMapHandle | null>(null);
   const stationStatuses = useStepFreeStore((s) => s.stationStatuses);
   const outageDetails = useStepFreeStore((s) => s.outageDetails);
   const feedHealth = useStepFreeStore((s) => s.feedHealth);
@@ -159,6 +160,23 @@ export default function HomeScreen() {
             ? `${feedHealth.mode === 'fixture' ? 'Fixture · ' : ''}Updated ${updatedSecondsAgo} s ago`
             : 'Checking elevators…';
 
+  const mapMarkers: MapMarkerItem[] = useMemo(
+    () =>
+      visibleStations.map((station) => {
+        const status = stationStatuses[station.id] ?? 'unverified';
+        const isSim = (outageDetails[station.id] ?? []).some((d) => d.source === 'simulated');
+        return {
+          id: station.id,
+          latitude: station.lat,
+          longitude: station.lng,
+          status,
+          accessibilityLabel: statusMarkerLabel(station.name, status),
+          simulated: isSim,
+        };
+      }),
+    [visibleStations, stationStatuses, outageDetails],
+  );
+
   const selectedStatus = selectedStation
     ? stationStatuses[selectedStation.id] ?? 'unverified'
     : null;
@@ -246,35 +264,20 @@ export default function HomeScreen() {
           />
         ) : (
           <View style={styles.mapWrap}>
-            <MapView
+            <SubwayMap
               ref={mapRef}
-              style={styles.map}
-              provider={PROVIDER_GOOGLE}
               initialRegion={MIDTOWN_MANHATTAN_REGION}
-              showsUserLocation={!locationDenied && userLocation !== null}
-              showsMyLocationButton={false}
+              markers={mapMarkers}
+              userLocation={!locationDenied ? userLocation : null}
+              reduceMotion={reduceMotion}
               onRegionChangeComplete={setRegion}
-              onPress={() => setSelectedStation(null)}
+              onMarkerPress={(stationId) => {
+                const st = BUNDLED_GRAPH_INDEX.stationById.get(stationId) ?? null;
+                setSelectedStation(st);
+              }}
+              onMapPress={() => setSelectedStation(null)}
               accessibilityLabel="New York City accessible subway map"
-            >
-              {visibleStations.map((station) => {
-                const status = stationStatuses[station.id] ?? 'unverified';
-                const isSim = (outageDetails[station.id] ?? []).some(
-                  (d) => d.source === 'simulated',
-                );
-                return (
-                  <Marker
-                    key={station.id}
-                    coordinate={{ latitude: station.lat, longitude: station.lng }}
-                    accessibilityLabel={statusMarkerLabel(station.name, status)}
-                    tracksViewChanges={false}
-                    onPress={() => setSelectedStation(station)}
-                  >
-                    <StatusChip status={status} compact simulated={isSim} />
-                  </Marker>
-                );
-              })}
-            </MapView>
+            />
 
             {!showMarkers && (
               <View style={styles.zoomHint} pointerEvents="none">
@@ -449,9 +452,6 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   mapWrap: {
-    flex: 1,
-  },
-  map: {
     flex: 1,
   },
   zoomHint: {

@@ -82,9 +82,10 @@ export default function SettingsScreen() {
             Data Attributions & Limitations
           </Text>
           <Text style={styles.bodyText}>
-            Powered by MTA static GTFS, MTA NYCT Elevator & Escalator Equipment/Outage feeds, and
-            NY State Open Data MTA Subway Stations. StepFree NYC is an independent hackathon project
-            and is not affiliated with, licensed, or endorsed by the MTA.
+            Powered by MTA static GTFS, MTA NYCT Elevator & Escalator Equipment/Outage feeds, NY
+            State Open Data MTA Subway Stations, and OpenStreetMap / CARTO map & routing services.
+            StepFree NYC is an independent project and is not affiliated with, licensed, or
+            endorsed by the MTA.
           </Text>
           <Text style={styles.bodyText}>
             Known simplifications: transfers between two accessible stations in the same station

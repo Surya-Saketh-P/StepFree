@@ -93,12 +93,80 @@ interface PlaceDetailsResponse {
   location?: { latitude?: number; longitude?: number };
 }
 
+interface PhotonFeatureCollection {
+  features?: {
+    geometry?: { coordinates?: [number, number] };
+    properties?: {
+      osm_id?: number;
+      name?: string;
+      housenumber?: string;
+      street?: string;
+      district?: string;
+      locality?: string;
+      city?: string;
+      state?: string;
+    };
+  }[];
+}
+
+export function parsePhotonFeatures(data: PhotonFeatureCollection): PlaceSuggestion[] {
+  const results: PlaceSuggestion[] = [];
+  for (let i = 0; i < (data.features ?? []).length; i++) {
+    const f = data.features![i]!;
+    const coords = f.geometry?.coordinates;
+    const p = f.properties;
+    if (!coords || coords.length < 2) continue;
+    const [lng, lat] = coords;
+    if (typeof lat !== 'number' || typeof lng !== 'number') continue;
+
+    const streetLine = [p?.housenumber, p?.street].filter(Boolean).join(' ').trim();
+    const title = p?.name || streetLine || 'New York location';
+    const areaParts = [streetLine !== title ? streetLine : '', p?.district || p?.locality, p?.city || p?.state].filter(
+      Boolean,
+    );
+    const subtitle = areaParts.join(', ') || 'New York, NY';
+
+    results.push({
+      id: `photon:${p?.osm_id ?? i}:${lat.toFixed(5)}:${lng.toFixed(5)}`,
+      title,
+      subtitle,
+      kind: 'place',
+      point: {
+        label: title,
+        lat,
+        lng,
+      },
+    });
+  }
+  return results;
+}
+
+async function autocompletePhotonNyc(query: string): Promise<PlaceSuggestion[]> {
+  try {
+    const url =
+      `https://photon.komoot.io/api/?q=${encodeURIComponent(query)}` +
+      `&lat=${MIDTOWN_MANHATTAN_REGION.latitude}&lon=${MIDTOWN_MANHATTAN_REGION.longitude}` +
+      `&bbox=-74.15,40.55,-73.75,40.90&limit=5&lang=en`;
+    const resp = await fetch(url);
+    if (!resp.ok) return [];
+    const data = (await resp.json()) as PhotonFeatureCollection;
+    return parsePhotonFeatures(data);
+  } catch {
+    return [];
+  }
+}
+
 export async function autocompletePlaces(query: string): Promise<PlaceSuggestion[]> {
   const local = searchLocalStations(query, 6);
-  const apiKey = getGoogleMapsKey();
   const trimmed = query.trim();
-  if (!apiKey || trimmed.length < 2) {
+  if (trimmed.length < 2) {
     return local;
+  }
+
+  const apiKey = getGoogleMapsKey();
+  if (!apiKey) {
+    const photonResults = await autocompletePhotonNyc(trimmed);
+    return [...local, ...photonResults];
   }
 
   try {
@@ -124,7 +192,8 @@ export async function autocompletePlaces(query: string): Promise<PlaceSuggestion
     });
 
     if (!resp.ok) {
-      return local;
+      const photonResults = await autocompletePhotonNyc(trimmed);
+      return [...local, ...photonResults];
     }
     const data = (await resp.json()) as PlacesAutocompleteResponse;
     const remote: PlaceSuggestion[] = [];
@@ -143,7 +212,8 @@ export async function autocompletePlaces(query: string): Promise<PlaceSuggestion
     }
     return [...local, ...remote];
   } catch {
-    return local;
+    const photonResults = await autocompletePhotonNyc(trimmed);
+    return [...local, ...photonResults];
   }
 }
 

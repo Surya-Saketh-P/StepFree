@@ -10,7 +10,6 @@ import {
   Text,
   View,
 } from 'react-native';
-import MapView, { Marker, Polyline, PROVIDER_GOOGLE } from 'react-native-maps';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { BUNDLED_GRAPH_INDEX } from '@/routing/bundledGraph';
 import { MIDTOWN_MANHATTAN_REGION } from '@/routing/constants';
@@ -22,6 +21,12 @@ import { DemoPanel } from '@/ui/DemoPanel';
 import { LegRow } from '@/ui/LegRow';
 import { LineBullet } from '@/ui/LineBullet';
 import { StatusChip } from '@/ui/StatusChip';
+import {
+  SubwayMap,
+  type MapMarkerItem,
+  type MapPolylineItem,
+  type SubwayMapHandle,
+} from '@/ui/SubwayMap';
 import { COLORS, SPACING, TOUCH_TARGET, TYPOGRAPHY } from '@/ui/theme';
 import { useReduceMotion } from '@/ui/useReduceMotion';
 import type { Leg } from '@/types';
@@ -40,7 +45,7 @@ function describeStep(leg: Leg, index: number, total: number): string {
 
 export default function ActiveTripScreen() {
   const router = useRouter();
-  const mapRef = useRef<MapView | null>(null);
+  const mapRef = useRef<SubwayMapHandle | null>(null);
   const activeTrip = useStepFreeStore((s) => s.activeTrip);
   const stationStatuses = useStepFreeStore((s) => s.stationStatuses);
   const outageDetails = useStepFreeStore((s) => s.outageDetails);
@@ -146,6 +151,45 @@ export default function ActiveTripScreen() {
     }
   }, [routeCoords, reduceMotion]);
 
+  const tripPolylines: MapPolylineItem[] = useMemo(() => {
+    if (!journey) return [];
+    const lines: MapPolylineItem[] = [];
+    journey.legs.forEach((leg, idx) => {
+      const fromSt = BUNDLED_GRAPH_INDEX.stationById.get(leg.from);
+      const toSt = BUNDLED_GRAPH_INDEX.stationById.get(leg.to);
+      if (!fromSt || !toSt) return;
+      const affected = affectedLegIndices.includes(idx);
+      lines.push({
+        id: `leg-poly-${idx}`,
+        coordinates: [
+          { latitude: fromSt.lat, longitude: fromSt.lng },
+          { latitude: toSt.lat, longitude: toSt.lng },
+        ],
+        color: affected ? COLORS.out : COLORS.selectedRouteNavy,
+        width: 5,
+        dashed: affected,
+      });
+    });
+    return lines;
+  }, [journey, affectedLegIndices]);
+
+  const tripMarkers: MapMarkerItem[] = useMemo(() => {
+    const items: MapMarkerItem[] = [];
+    for (const id of outWatchedStationIds) {
+      const st = BUNDLED_GRAPH_INDEX.stationById.get(id);
+      if (!st) continue;
+      items.push({
+        id: `out-${id}`,
+        latitude: st.lat,
+        longitude: st.lng,
+        status: 'out',
+        accessibilityLabel: `${st.name}, elevator out of service`,
+        simulated: alertSimulated,
+      });
+    }
+    return items;
+  }, [outWatchedStationIds, alertSimulated]);
+
   if (!activeTrip || !journey) {
     return (
       <SafeAreaView style={styles.emptyWrap}>
@@ -202,48 +246,14 @@ export default function ActiveTripScreen() {
   return (
     <SafeAreaView style={styles.container} edges={['bottom']}>
       <View style={styles.mapStrip}>
-        <MapView
+        <SubwayMap
           ref={mapRef}
-          style={styles.map}
-          provider={PROVIDER_GOOGLE}
           initialRegion={MIDTOWN_MANHATTAN_REGION}
+          polylines={tripPolylines}
+          markers={tripMarkers}
+          reduceMotion={reduceMotion}
           accessibilityLabel="Active trip route map"
-        >
-          {journey.legs.map((leg, idx) => {
-            const fromSt = BUNDLED_GRAPH_INDEX.stationById.get(leg.from);
-            const toSt = BUNDLED_GRAPH_INDEX.stationById.get(leg.to);
-            if (!fromSt || !toSt) return null;
-            const affected = affectedLegIndices.includes(idx);
-            const coords = [
-              { latitude: fromSt.lat, longitude: fromSt.lng },
-              { latitude: toSt.lat, longitude: toSt.lng },
-            ];
-            return (
-              <Polyline
-                key={`leg-poly-${idx}`}
-                coordinates={coords}
-                strokeColor={affected ? COLORS.out : COLORS.selectedRouteNavy}
-                strokeWidth={5}
-                lineDashPattern={affected ? [8, 4] : undefined}
-              />
-            );
-          })}
-
-          {outWatchedStationIds.map((id) => {
-            const st = BUNDLED_GRAPH_INDEX.stationById.get(id);
-            if (!st) return null;
-            return (
-              <Marker
-                key={`out-${id}`}
-                coordinate={{ latitude: st.lat, longitude: st.lng }}
-                accessibilityLabel={`${st.name}, elevator out of service`}
-                tracksViewChanges={false}
-              >
-                <StatusChip status="out" compact simulated={alertSimulated} />
-              </Marker>
-            );
-          })}
-        </MapView>
+        />
       </View>
 
       <ScrollView contentContainerStyle={styles.content}>
@@ -384,9 +394,6 @@ const styles = StyleSheet.create({
     height: '28%',
     borderBottomWidth: 1,
     borderBottomColor: COLORS.border,
-  },
-  map: {
-    flex: 1,
   },
   content: {
     padding: SPACING.md,

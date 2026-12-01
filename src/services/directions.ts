@@ -1,3 +1,4 @@
+import { WALK_SPEED_METERS_PER_MINUTE } from '@/routing/constants';
 import { estimateWalkMinutes, haversineMeters, type GeoPoint } from '@/routing/graph';
 
 export interface LatLng {
@@ -70,13 +71,63 @@ interface DirectionsApiResponse {
   }[];
 }
 
+interface OsrmRouteResponse {
+  code?: string;
+  routes?: {
+    distance?: number;
+    geometry?: {
+      coordinates?: [number, number][];
+    };
+  }[];
+}
+
+export function parseOsrmWalkingResponse(
+  data: OsrmRouteResponse,
+  from: GeoPoint,
+  to: GeoPoint,
+): WalkingLegResult | null {
+  const route = data.routes?.[0];
+  const rawCoords = route?.geometry?.coordinates;
+  if (data.code !== 'Ok' || !rawCoords || rawCoords.length < 2) {
+    return null;
+  }
+  const coordinates = rawCoords.map(([lng, lat]) => ({ latitude: lat, longitude: lng }));
+  const distMeters =
+    typeof route.distance === 'number' && route.distance > 0
+      ? route.distance
+      : haversineMeters(from, to) * 1.3;
+  const minutes = Math.max(1, Math.round(distMeters / WALK_SPEED_METERS_PER_MINUTE));
+  return {
+    minutes,
+    estimated: false,
+    coordinates,
+  };
+}
+
+async function fetchOsrmWalkingDirections(
+  from: GeoPoint,
+  to: GeoPoint,
+): Promise<WalkingLegResult> {
+  try {
+    const url =
+      `https://router.project-osrm.org/route/v1/foot/` +
+      `${from.lng},${from.lat};${to.lng},${to.lat}?overview=full&geometries=geojson`;
+    const resp = await fetch(url);
+    if (!resp.ok) return fallbackWalkingLeg(from, to);
+    const data = (await resp.json()) as OsrmRouteResponse;
+    return parseOsrmWalkingResponse(data, from, to) ?? fallbackWalkingLeg(from, to);
+  } catch {
+    return fallbackWalkingLeg(from, to);
+  }
+}
+
 export async function fetchWalkingDirections(
   from: GeoPoint,
   to: GeoPoint,
 ): Promise<WalkingLegResult> {
   const apiKey = getGoogleMapsKey();
   if (!apiKey) {
-    return fallbackWalkingLeg(from, to);
+    return fetchOsrmWalkingDirections(from, to);
   }
 
   try {
@@ -84,13 +135,13 @@ export async function fetchWalkingDirections(
       `https://maps.googleapis.com/maps/api/directions/json` +
       `?origin=${from.lat},${from.lng}&destination=${to.lat},${to.lng}&mode=walking&key=${encodeURIComponent(apiKey)}`;
     const resp = await fetch(url);
-    if (!resp.ok) return fallbackWalkingLeg(from, to);
+    if (!resp.ok) return fetchOsrmWalkingDirections(from, to);
     const data = (await resp.json()) as DirectionsApiResponse;
     const route = data.routes?.[0];
     const durationSec = route?.legs?.[0]?.duration?.value;
     const encoded = route?.overview_polyline?.points;
     if (data.status !== 'OK' || typeof durationSec !== 'number' || !encoded) {
-      return fallbackWalkingLeg(from, to);
+      return fetchOsrmWalkingDirections(from, to);
     }
 
     const decoded = decodePolyline(encoded);
@@ -106,6 +157,6 @@ export async function fetchWalkingDirections(
             ],
     };
   } catch {
-    return fallbackWalkingLeg(from, to);
+    return fetchOsrmWalkingDirections(from, to);
   }
 }

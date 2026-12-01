@@ -26,7 +26,7 @@ You can run StepFree NYC right away in Expo Go with recorded MTA fixtures (`EXPO
    EXPO_PUBLIC_FIXTURE_MODE=true
    EXPO_PUBLIC_DEMO_MODE=true
    ```
-   *(Optional: add `EXPO_PUBLIC_GOOGLE_MAPS_API_KEY` for Google Maps street address autocomplete via Places API (New) and walking polylines via Directions API. Without a Google key, local accessible station-name search and `1.3x` at `4 km/h` estimated walking legs work automatically.)*
+   *(Optional: add `EXPO_PUBLIC_GOOGLE_MAPS_API_KEY` if you want native Google Maps SDK tiles and Google Places/Directions. When left blank, StepFree automatically uses a keyless Leaflet + CARTO/OpenStreetMap map, Photon NYC street search, and OSRM walking directions with estimated fallback.)*
 4. **Run tests:**
    ```bash
    npm test

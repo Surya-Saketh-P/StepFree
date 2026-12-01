@@ -1,7 +1,6 @@
 import { useRouter } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import MapView, { Marker, Polyline, PROVIDER_GOOGLE } from 'react-native-maps';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { BUNDLED_GRAPH_INDEX } from '@/routing/bundledGraph';
 import { MIDTOWN_MANHATTAN_REGION } from '@/routing/constants';
@@ -10,7 +9,12 @@ import { useStepFreeStore } from '@/state/store';
 import { AlertBanner } from '@/ui/AlertBanner';
 import { BigButton } from '@/ui/BigButton';
 import { RouteCard } from '@/ui/RouteCard';
-import { StatusChip } from '@/ui/StatusChip';
+import {
+  SubwayMap,
+  type MapMarkerItem,
+  type MapPolylineItem,
+  type SubwayMapHandle,
+} from '@/ui/SubwayMap';
 import { COLORS, SPACING, TYPOGRAPHY } from '@/ui/theme';
 import { useReduceMotion } from '@/ui/useReduceMotion';
 import type { Journey } from '@/types';
@@ -28,7 +32,7 @@ function journeyStationCoordinates(journey: Journey): LatLng[] {
 
 export default function ResultsScreen() {
   const router = useRouter();
-  const mapRef = useRef<MapView | null>(null);
+  const mapRef = useRef<SubwayMapHandle | null>(null);
   const origin = useStepFreeStore((s) => s.origin);
   const destination = useStepFreeStore((s) => s.destination);
   const planResult = useStepFreeStore((s) => s.planResult);
@@ -126,14 +130,20 @@ export default function ResultsScreen() {
     };
   }, [activeJourney, origin, destination]);
 
-  const walkFirstCoords =
-    activeJourney && activeJourney.legs[0]?.kind === 'walk'
-      ? (walkCoordsByJourney[activeJourney.id]?.firstCoords ?? [])
-      : [];
-  const walkLastCoords =
-    activeJourney && activeJourney.legs[activeJourney.legs.length - 1]?.kind === 'walk'
-      ? (walkCoordsByJourney[activeJourney.id]?.lastCoords ?? [])
-      : [];
+  const walkFirstCoords = useMemo(
+    () =>
+      activeJourney && activeJourney.legs[0]?.kind === 'walk'
+        ? (walkCoordsByJourney[activeJourney.id]?.firstCoords ?? [])
+        : [],
+    [activeJourney, walkCoordsByJourney],
+  );
+  const walkLastCoords = useMemo(
+    () =>
+      activeJourney && activeJourney.legs[activeJourney.legs.length - 1]?.kind === 'walk'
+        ? (walkCoordsByJourney[activeJourney.id]?.lastCoords ?? [])
+        : [],
+    [activeJourney, walkCoordsByJourney],
+  );
 
   const enrichedJourneys = useMemo(() => {
     return journeys.map((j) => {
@@ -186,6 +196,71 @@ export default function ResultsScreen() {
     return Array.from(ids);
   }, [journeys, planResult]);
 
+  const mapPolylines: MapPolylineItem[] = useMemo(() => {
+    const list: MapPolylineItem[] = [];
+    for (const alt of journeys) {
+      if (alt.id === activeJourney?.id) continue;
+      const coords = journeyStationCoordinates(alt);
+      if (coords.length >= 2) {
+        list.push({
+          id: `alt-${alt.id}`,
+          coordinates: coords,
+          color: COLORS.alternativeRouteGrey,
+          width: 3,
+        });
+      }
+    }
+    if (selectedCoords.length >= 2) {
+      list.push({
+        id: 'selected-casing',
+        coordinates: selectedCoords,
+        color: COLORS.selectedRouteCasing,
+        width: 9,
+      });
+      list.push({
+        id: 'selected-navy',
+        coordinates: selectedCoords,
+        color: COLORS.selectedRouteNavy,
+        width: 5,
+      });
+    }
+    if (walkFirstCoords.length >= 2) {
+      list.push({
+        id: 'walk-first',
+        coordinates: walkFirstCoords,
+        color: COLORS.accent,
+        width: 4,
+        dashed: true,
+      });
+    }
+    if (walkLastCoords.length >= 2) {
+      list.push({
+        id: 'walk-last',
+        coordinates: walkLastCoords,
+        color: COLORS.accent,
+        width: 4,
+        dashed: true,
+      });
+    }
+    return list;
+  }, [journeys, activeJourney, selectedCoords, walkFirstCoords, walkLastCoords]);
+
+  const mapMarkers: MapMarkerItem[] = useMemo(() => {
+    const items: MapMarkerItem[] = [];
+    for (const stationId of avoidedStationIds) {
+      const st = BUNDLED_GRAPH_INDEX.stationById.get(stationId);
+      if (!st) continue;
+      items.push({
+        id: `avoid-${stationId}`,
+        latitude: st.lat,
+        longitude: st.lng,
+        status: 'out',
+        accessibilityLabel: `${st.name}, elevator out of service`,
+      });
+    }
+    return items;
+  }, [avoidedStationIds]);
+
   if (!planResult) {
     return (
       <SafeAreaView style={styles.emptyWrap}>
@@ -198,77 +273,14 @@ export default function ResultsScreen() {
   return (
     <SafeAreaView style={styles.container} edges={['bottom']}>
       <View style={styles.mapContainer}>
-        <MapView
+        <SubwayMap
           ref={mapRef}
-          style={styles.map}
-          provider={PROVIDER_GOOGLE}
           initialRegion={MIDTOWN_MANHATTAN_REGION}
+          polylines={mapPolylines}
+          markers={mapMarkers}
+          reduceMotion={reduceMotion}
           accessibilityLabel="Map showing step-free route options"
-        >
-          {/* Alternative routes in grey */}
-          {journeys
-            .filter((j) => j.id !== activeJourney?.id)
-            .map((alt) => {
-              const coords = journeyStationCoordinates(alt);
-              if (coords.length < 2) return null;
-              return (
-                <Polyline
-                  key={alt.id}
-                  coordinates={coords}
-                  strokeColor={COLORS.alternativeRouteGrey}
-                  strokeWidth={3}
-                />
-              );
-            })}
-
-          {/* Selected route: white casing + 5px navy line */}
-          {selectedCoords.length >= 2 && (
-            <>
-              <Polyline
-                coordinates={selectedCoords}
-                strokeColor={COLORS.selectedRouteCasing}
-                strokeWidth={9}
-              />
-              <Polyline
-                coordinates={selectedCoords}
-                strokeColor={COLORS.selectedRouteNavy}
-                strokeWidth={5}
-              />
-            </>
-          )}
-
-          {walkFirstCoords.length >= 2 && (
-            <Polyline
-              coordinates={walkFirstCoords}
-              strokeColor={COLORS.accent}
-              strokeWidth={4}
-              lineDashPattern={[6, 4]}
-            />
-          )}
-          {walkLastCoords.length >= 2 && (
-            <Polyline
-              coordinates={walkLastCoords}
-              strokeColor={COLORS.accent}
-              strokeWidth={4}
-              lineDashPattern={[6, 4]}
-            />
-          )}
-
-          {avoidedStationIds.map((stationId) => {
-            const st = BUNDLED_GRAPH_INDEX.stationById.get(stationId);
-            if (!st) return null;
-            return (
-              <Marker
-                key={`avoid-${stationId}`}
-                coordinate={{ latitude: st.lat, longitude: st.lng }}
-                accessibilityLabel={`${st.name}, elevator out of service`}
-                tracksViewChanges={false}
-              >
-                <StatusChip status="out" compact />
-              </Marker>
-            );
-          })}
-        </MapView>
+        />
       </View>
 
       <ScrollView contentContainerStyle={styles.sheetContent}>
@@ -346,9 +358,6 @@ const styles = StyleSheet.create({
     height: '38%',
     borderBottomWidth: 1,
     borderBottomColor: COLORS.border,
-  },
-  map: {
-    flex: 1,
   },
   sheetContent: {
     padding: SPACING.md,
