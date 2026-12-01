@@ -1,0 +1,9698 @@
+{
+  "generatedAt": "2026-12-01T09:22:45.611Z",
+  "bbox": {
+    "south": 40.675,
+    "north": 40.835,
+    "west": -74.03,
+    "east": -73.915
+  },
+  "routes": {
+    "1": {
+      "id": "1",
+      "shortName": "1",
+      "longName": "Broadway - 7 Avenue Local",
+      "color": "#D82233",
+      "textColor": "#FFFFFF"
+    },
+    "2": {
+      "id": "2",
+      "shortName": "2",
+      "longName": "7 Avenue Express",
+      "color": "#D82233",
+      "textColor": "#FFFFFF"
+    },
+    "3": {
+      "id": "3",
+      "shortName": "3",
+      "longName": "7 Avenue Express",
+      "color": "#D82233",
+      "textColor": "#FFFFFF"
+    },
+    "4": {
+      "id": "4",
+      "shortName": "4",
+      "longName": "Lexington Avenue Express",
+      "color": "#009952",
+      "textColor": "#FFFFFF"
+    },
+    "5": {
+      "id": "5",
+      "shortName": "5",
+      "longName": "Lexington Avenue Express",
+      "color": "#009952",
+      "textColor": "#FFFFFF"
+    },
+    "6": {
+      "id": "6",
+      "shortName": "6",
+      "longName": "Lexington Avenue Local",
+      "color": "#009952",
+      "textColor": "#FFFFFF"
+    },
+    "7": {
+      "id": "7",
+      "shortName": "7",
+      "longName": "Flushing Local",
+      "color": "#9A38A1",
+      "textColor": "#FFFFFF"
+    },
+    "6X": {
+      "id": "6X",
+      "shortName": "6X",
+      "longName": "Pelham Bay Park Express",
+      "color": "#009952",
+      "textColor": "#FFFFFF"
+    },
+    "7X": {
+      "id": "7X",
+      "shortName": "7X",
+      "longName": "Flushing Express",
+      "color": "#9A38A1",
+      "textColor": "#FFFFFF"
+    },
+    "A": {
+      "id": "A",
+      "shortName": "A",
+      "longName": "8 Avenue Express",
+      "color": "#0062CF",
+      "textColor": "#FFFFFF"
+    },
+    "B": {
+      "id": "B",
+      "shortName": "B",
+      "longName": "6 Avenue Express",
+      "color": "#EB6800",
+      "textColor": "#FFFFFF"
+    },
+    "C": {
+      "id": "C",
+      "shortName": "C",
+      "longName": "8 Avenue Local",
+      "color": "#0062CF",
+      "textColor": "#FFFFFF"
+    },
+    "D": {
+      "id": "D",
+      "shortName": "D",
+      "longName": "6 Avenue Express",
+      "color": "#EB6800",
+      "textColor": "#FFFFFF"
+    },
+    "E": {
+      "id": "E",
+      "shortName": "E",
+      "longName": "8 Avenue Local",
+      "color": "#0062CF",
+      "textColor": "#FFFFFF"
+    },
+    "F": {
+      "id": "F",
+      "shortName": "F",
+      "longName": "Queens Blvd Express/6 Av Local",
+      "color": "#EB6800",
+      "textColor": "#FFFFFF"
+    },
+    "G": {
+      "id": "G",
+      "shortName": "G",
+      "longName": "Brooklyn-Queens Crosstown",
+      "color": "#799534",
+      "textColor": "#FFFFFF"
+    },
+    "GS": {
+      "id": "GS",
+      "shortName": "S",
+      "longName": "42 St Shuttle",
+      "color": "#7C858C",
+      "textColor": "#FFFFFF"
+    },
+    "J": {
+      "id": "J",
+      "shortName": "J",
+      "longName": "Nassau St Local",
+      "color": "#8E5C33",
+      "textColor": "#FFFFFF"
+    },
+    "L": {
+      "id": "L",
+      "shortName": "L",
+      "longName": "14 St-Canarsie Local",
+      "color": "#7C858C",
+      "textColor": "#FFFFFF"
+    },
+    "M": {
+      "id": "M",
+      "shortName": "M",
+      "longName": "Queens Blvd Local/6 Av Local",
+      "color": "#EB6800",
+      "textColor": "#FFFFFF"
+    },
+    "N": {
+      "id": "N",
+      "shortName": "N",
+      "longName": "Broadway Local",
+      "color": "#F6BC26",
+      "textColor": "#000000"
+    },
+    "Q": {
+      "id": "Q",
+      "shortName": "Q",
+      "longName": "Broadway Express",
+      "color": "#F6BC26",
+      "textColor": "#000000"
+    },
+    "R": {
+      "id": "R",
+      "shortName": "R",
+      "longName": "Broadway Local",
+      "color": "#F6BC26",
+      "textColor": "#000000"
+    },
+    "W": {
+      "id": "W",
+      "shortName": "W",
+      "longName": "Broadway Local",
+      "color": "#F6BC26",
+      "textColor": "#000000"
+    }
+  },
+  "stations": [
+    {
+      "id": "L06",
+      "complexId": "119",
+      "name": "1 Av",
+      "lat": 40.730953,
+      "lng": -73.981628,
+      "routes": [
+        "L"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "621",
+      "complexId": "392",
+      "name": "125 St",
+      "lat": 40.804138,
+      "lng": -73.937594,
+      "routes": [
+        "4",
+        "5",
+        "6",
+        "6X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "A15",
+      "complexId": "153",
+      "name": "125 St",
+      "lat": 40.811109,
+      "lng": -73.952343,
+      "routes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "224",
+      "complexId": "438",
+      "name": "135 St",
+      "lat": 40.814229,
+      "lng": -73.94077,
+      "routes": [
+        "2",
+        "3"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "115",
+      "complexId": "305",
+      "name": "137 St-City College",
+      "lat": 40.822008,
+      "lng": -73.953676,
+      "routes": [
+        "1"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "132",
+      "complexId": "601",
+      "name": "14 St",
+      "lat": 40.737826,
+      "lng": -74.000201,
+      "routes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "A31",
+      "complexId": "618",
+      "name": "14 St",
+      "lat": 40.740893,
+      "lng": -74.00169,
+      "routes": [
+        "A",
+        "C",
+        "E"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "D19",
+      "complexId": "601",
+      "name": "14 St",
+      "lat": 40.738228,
+      "lng": -73.996209,
+      "routes": [
+        "F",
+        "M"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "L03",
+      "complexId": "602",
+      "name": "14 St-Union Sq",
+      "lat": 40.734789,
+      "lng": -73.99073,
+      "routes": [
+        "L"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "R20",
+      "complexId": "602",
+      "name": "14 St-Union Sq",
+      "lat": 40.735736,
+      "lng": -73.990568,
+      "routes": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "222",
+      "complexId": "603",
+      "name": "149 St-Hostos",
+      "lat": 40.81841,
+      "lng": -73.926718,
+      "routes": [
+        "2",
+        "5"
+      ],
+      "ada": 1,
+      "borough": "Bx"
+    },
+    {
+      "id": "415",
+      "complexId": "603",
+      "name": "149 St-Hostos",
+      "lat": 40.818375,
+      "lng": -73.927351,
+      "routes": [
+        "4"
+      ],
+      "ada": 1,
+      "borough": "Bx"
+    },
+    {
+      "id": "414",
+      "complexId": "604",
+      "name": "161 St-Yankee Stadium",
+      "lat": 40.827994,
+      "lng": -73.925831,
+      "routes": [
+        "4"
+      ],
+      "ada": 1,
+      "borough": "Bx"
+    },
+    {
+      "id": "D11",
+      "complexId": "604",
+      "name": "161 St-Yankee Stadium",
+      "lat": 40.827905,
+      "lng": -73.925651,
+      "routes": [
+        "B",
+        "D"
+      ],
+      "ada": 1,
+      "borough": "Bx"
+    },
+    {
+      "id": "B04",
+      "complexId": "221",
+      "name": "21 St-Queensbridge",
+      "lat": 40.754203,
+      "lng": -73.942836,
+      "routes": [
+        "M"
+      ],
+      "ada": 1,
+      "borough": "Q"
+    },
+    {
+      "id": "634",
+      "complexId": "405",
+      "name": "23 St-Baruch College",
+      "lat": 40.739864,
+      "lng": -73.986599,
+      "routes": [
+        "6",
+        "6X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "221",
+      "complexId": "434",
+      "name": "3 Av-149 St",
+      "lat": 40.816109,
+      "lng": -73.917757,
+      "routes": [
+        "2",
+        "5"
+      ],
+      "ada": 1,
+      "borough": "Bx"
+    },
+    {
+      "id": "D17",
+      "complexId": "607",
+      "name": "34 St-Herald Sq",
+      "lat": 40.749719,
+      "lng": -73.987823,
+      "routes": [
+        "B",
+        "D",
+        "F",
+        "M"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "R17",
+      "complexId": "607",
+      "name": "34 St-Herald Sq",
+      "lat": 40.749567,
+      "lng": -73.98795,
+      "routes": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "726",
+      "complexId": "471",
+      "name": "34 St-Hudson Yards",
+      "lat": 40.755882,
+      "lng": -74.00191,
+      "routes": [
+        "7",
+        "7X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "128",
+      "complexId": "318",
+      "name": "34 St-Penn Station",
+      "lat": 40.750373,
+      "lng": -73.991057,
+      "routes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "A28",
+      "complexId": "164",
+      "name": "34 St-Penn Station",
+      "lat": 40.752287,
+      "lng": -73.993391,
+      "routes": [
+        "A",
+        "C",
+        "E"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "A27",
+      "complexId": "611",
+      "name": "42 St-Port Authority Bus Terminal",
+      "lat": 40.757308,
+      "lng": -73.989735,
+      "routes": [
+        "A",
+        "C",
+        "E"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "D15",
+      "complexId": "225",
+      "name": "47-50 Sts-Rockefeller Ctr",
+      "lat": 40.758663,
+      "lng": -73.981329,
+      "routes": [
+        "B",
+        "D",
+        "F",
+        "M"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "630",
+      "complexId": "612",
+      "name": "51 St",
+      "lat": 40.757107,
+      "lng": -73.97192,
+      "routes": [
+        "6",
+        "6X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "B10",
+      "complexId": "224",
+      "name": "57 St",
+      "lat": 40.763972,
+      "lng": -73.97745,
+      "routes": [
+        "M"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "R14",
+      "complexId": "9",
+      "name": "57 St-7 Av",
+      "lat": 40.764664,
+      "lng": -73.980658,
+      "routes": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "125",
+      "complexId": "614",
+      "name": "59 St-Columbus Circle",
+      "lat": 40.768247,
+      "lng": -73.981929,
+      "routes": [
+        "1"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "A24",
+      "complexId": "614",
+      "name": "59 St-Columbus Circle",
+      "lat": 40.768296,
+      "lng": -73.981736,
+      "routes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "L02",
+      "complexId": "601",
+      "name": "6 Av",
+      "lat": 40.737335,
+      "lng": -73.996786,
+      "routes": [
+        "L"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "124",
+      "complexId": "314",
+      "name": "66 St-Lincoln Center",
+      "lat": 40.77344,
+      "lng": -73.982209,
+      "routes": [
+        "1"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "628",
+      "complexId": "399",
+      "name": "68 St-Hunter College",
+      "lat": 40.768141,
+      "lng": -73.96387,
+      "routes": [
+        "6",
+        "6X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "123",
+      "complexId": "313",
+      "name": "72 St",
+      "lat": 40.778453,
+      "lng": -73.98197,
+      "routes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "Q03",
+      "complexId": "477",
+      "name": "72 St",
+      "lat": 40.768799,
+      "lng": -73.958424,
+      "routes": [
+        "Q"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "L01",
+      "complexId": "618",
+      "name": "8 Av",
+      "lat": 40.739777,
+      "lng": -74.002578,
+      "routes": [
+        "L"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "Q04",
+      "complexId": "476",
+      "name": "86 St",
+      "lat": 40.777891,
+      "lng": -73.951787,
+      "routes": [
+        "Q"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "120",
+      "complexId": "310",
+      "name": "96 St",
+      "lat": 40.793919,
+      "lng": -73.972323,
+      "routes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "Q05",
+      "complexId": "475",
+      "name": "96 St",
+      "lat": 40.784318,
+      "lng": -73.947152,
+      "routes": [
+        "Q"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "R03",
+      "complexId": "2",
+      "name": "Astoria Blvd",
+      "lat": 40.770258,
+      "lng": -73.917843,
+      "routes": [
+        "N",
+        "W"
+      ],
+      "ada": 1,
+      "borough": "Q"
+    },
+    {
+      "id": "235",
+      "complexId": "617",
+      "name": "Atlantic Av-Barclays Ctr",
+      "lat": 40.684359,
+      "lng": -73.977666,
+      "routes": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "D24",
+      "complexId": "617",
+      "name": "Atlantic Av-Barclays Ctr",
+      "lat": 40.68446,
+      "lng": -73.97689,
+      "routes": [
+        "B",
+        "Q"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "R31",
+      "complexId": "617",
+      "name": "Atlantic Av-Barclays Ctr",
+      "lat": 40.683666,
+      "lng": -73.97881,
+      "routes": [
+        "D",
+        "N",
+        "R"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "L08",
+      "complexId": "120",
+      "name": "Bedford Av",
+      "lat": 40.717304,
+      "lng": -73.956872,
+      "routes": [
+        "L"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "637",
+      "complexId": "619",
+      "name": "Bleecker St",
+      "lat": 40.725915,
+      "lng": -73.994659,
+      "routes": [
+        "6",
+        "6X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "232",
+      "complexId": "620",
+      "name": "Borough Hall",
+      "lat": 40.693219,
+      "lng": -73.989998,
+      "routes": [
+        "2",
+        "3"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "423",
+      "complexId": "620",
+      "name": "Borough Hall",
+      "lat": 40.692404,
+      "lng": -73.990151,
+      "routes": [
+        "4",
+        "5"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "420",
+      "complexId": "414",
+      "name": "Bowling Green",
+      "lat": 40.704817,
+      "lng": -74.014065,
+      "routes": [
+        "4",
+        "5"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "D21",
+      "complexId": "619",
+      "name": "Broadway-Lafayette St",
+      "lat": 40.725297,
+      "lng": -73.996204,
+      "routes": [
+        "B",
+        "D",
+        "F",
+        "M"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "640",
+      "complexId": "622",
+      "name": "Brooklyn Bridge-City Hall",
+      "lat": 40.713065,
+      "lng": -74.004131,
+      "routes": [
+        "4",
+        "5",
+        "6",
+        "6X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "639",
+      "complexId": "623",
+      "name": "Canal St",
+      "lat": 40.718803,
+      "lng": -74.000193,
+      "routes": [
+        "6",
+        "6X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "137",
+      "complexId": "327",
+      "name": "Chambers St",
+      "lat": 40.715478,
+      "lng": -74.009266,
+      "routes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "M21",
+      "complexId": "622",
+      "name": "Chambers St",
+      "lat": 40.713243,
+      "lng": -74.003401,
+      "routes": [
+        "J"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "R25",
+      "complexId": "624",
+      "name": "Cortlandt St",
+      "lat": 40.710668,
+      "lng": -74.011029,
+      "routes": [
+        "R",
+        "W"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "719",
+      "complexId": "606",
+      "name": "Court Sq",
+      "lat": 40.747023,
+      "lng": -73.945264,
+      "routes": [
+        "7",
+        "7X"
+      ],
+      "ada": 1,
+      "borough": "Q"
+    },
+    {
+      "id": "G22",
+      "complexId": "606",
+      "name": "Court Sq",
+      "lat": 40.746554,
+      "lng": -73.943832,
+      "routes": [
+        "G"
+      ],
+      "ada": 1,
+      "borough": "Q"
+    },
+    {
+      "id": "R30",
+      "complexId": "26",
+      "name": "DeKalb Av",
+      "lat": 40.690635,
+      "lng": -73.981824,
+      "routes": [
+        "B",
+        "Q",
+        "R"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "M12",
+      "complexId": "98",
+      "name": "Flushing Av",
+      "lat": 40.70026,
+      "lng": -73.941126,
+      "routes": [
+        "J",
+        "M"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "A45",
+      "complexId": "627",
+      "name": "Franklin Av",
+      "lat": 40.68138,
+      "lng": -73.956848,
+      "routes": [
+        "C"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "S01",
+      "complexId": "627",
+      "name": "Franklin Av",
+      "lat": 40.680596,
+      "lng": -73.955827,
+      "routes": [],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "229",
+      "complexId": "628",
+      "name": "Fulton St",
+      "lat": 40.709416,
+      "lng": -74.006571,
+      "routes": [
+        "2",
+        "3"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "418",
+      "complexId": "628",
+      "name": "Fulton St",
+      "lat": 40.710368,
+      "lng": -74.009509,
+      "routes": [
+        "4",
+        "5"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "A38",
+      "complexId": "628",
+      "name": "Fulton St",
+      "lat": 40.710197,
+      "lng": -74.007691,
+      "routes": [
+        "A",
+        "C"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "M22",
+      "complexId": "628",
+      "name": "Fulton St",
+      "lat": 40.710374,
+      "lng": -74.007582,
+      "routes": [
+        "J"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "631",
+      "complexId": "610",
+      "name": "Grand Central-42 St",
+      "lat": 40.751776,
+      "lng": -73.976848,
+      "routes": [
+        "4",
+        "5",
+        "6",
+        "6X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "723",
+      "complexId": "610",
+      "name": "Grand Central-42 St",
+      "lat": 40.751431,
+      "lng": -73.976041,
+      "routes": [
+        "7",
+        "7X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "901",
+      "complexId": "610",
+      "name": "Grand Central-42 St",
+      "lat": 40.752769,
+      "lng": -73.979189,
+      "routes": [
+        "GS"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "L12",
+      "complexId": "123",
+      "name": "Grand St",
+      "lat": 40.711926,
+      "lng": -73.94067,
+      "routes": [
+        "L"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "G26",
+      "complexId": "283",
+      "name": "Greenpoint Av",
+      "lat": 40.731352,
+      "lng": -73.954449,
+      "routes": [
+        "G"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "301",
+      "complexId": "436",
+      "name": "Harlem-148 St",
+      "lat": 40.82388,
+      "lng": -73.93647,
+      "routes": [
+        "3"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "A41",
+      "complexId": "636",
+      "name": "Jay St-MetroTech",
+      "lat": 40.692338,
+      "lng": -73.987342,
+      "routes": [
+        "A",
+        "C",
+        "F"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "R29",
+      "complexId": "636",
+      "name": "Jay St-MetroTech",
+      "lat": 40.69218,
+      "lng": -73.985942,
+      "routes": [
+        "R"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "F11",
+      "complexId": "612",
+      "name": "Lexington Av/53 St",
+      "lat": 40.757552,
+      "lng": -73.969055,
+      "routes": [
+        "E",
+        "F"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "B08",
+      "complexId": "223",
+      "name": "Lexington Av/63 St",
+      "lat": 40.764629,
+      "lng": -73.966113,
+      "routes": [
+        "M",
+        "Q"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "L10",
+      "complexId": "629",
+      "name": "Lorimer St",
+      "lat": 40.714063,
+      "lng": -73.950275,
+      "routes": [
+        "L"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "M16",
+      "complexId": "101",
+      "name": "Marcy Av",
+      "lat": 40.708359,
+      "lng": -73.957757,
+      "routes": [
+        "J",
+        "M"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "G29",
+      "complexId": "629",
+      "name": "Metropolitan Av",
+      "lat": 40.712792,
+      "lng": -73.951418,
+      "routes": [
+        "G"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "G21",
+      "complexId": "273",
+      "name": "Queens Plaza",
+      "lat": 40.748973,
+      "lng": -73.937243,
+      "routes": [
+        "E",
+        "F",
+        "R"
+      ],
+      "ada": 1,
+      "borough": "Q"
+    },
+    {
+      "id": "718",
+      "complexId": "461",
+      "name": "Queensboro Plaza",
+      "lat": 40.750582,
+      "lng": -73.940202,
+      "routes": [
+        "7",
+        "7X"
+      ],
+      "ada": 1,
+      "borough": "Q"
+    },
+    {
+      "id": "R09",
+      "complexId": "461",
+      "name": "Queensboro Plaza",
+      "lat": 40.750582,
+      "lng": -73.940202,
+      "routes": [
+        "N",
+        "W"
+      ],
+      "ada": 1,
+      "borough": "Q"
+    },
+    {
+      "id": "B06",
+      "complexId": "222",
+      "name": "Roosevelt Island",
+      "lat": 40.759145,
+      "lng": -73.95326,
+      "routes": [
+        "M"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "142",
+      "complexId": "635",
+      "name": "South Ferry",
+      "lat": 40.702068,
+      "lng": -74.013664,
+      "routes": [
+        "1"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "127",
+      "complexId": "611",
+      "name": "Times Sq-42 St",
+      "lat": 40.75529,
+      "lng": -73.987495,
+      "routes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "725",
+      "complexId": "611",
+      "name": "Times Sq-42 St",
+      "lat": 40.755477,
+      "lng": -73.987691,
+      "routes": [
+        "7",
+        "7X"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "902",
+      "complexId": "611",
+      "name": "Times Sq-42 St",
+      "lat": 40.755983,
+      "lng": -73.986229,
+      "routes": [
+        "GS"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "R16",
+      "complexId": "611",
+      "name": "Times Sq-42 St",
+      "lat": 40.754672,
+      "lng": -73.986754,
+      "routes": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "A48",
+      "complexId": "181",
+      "name": "Utica Av",
+      "lat": 40.679364,
+      "lng": -73.930729,
+      "routes": [
+        "A",
+        "C"
+      ],
+      "ada": 1,
+      "borough": "Bk"
+    },
+    {
+      "id": "A32",
+      "complexId": "167",
+      "name": "W 4 St-Wash Sq",
+      "lat": 40.732338,
+      "lng": -74.000495,
+      "routes": [
+        "A",
+        "C",
+        "E"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "D20",
+      "complexId": "167",
+      "name": "W 4 St-Wash Sq",
+      "lat": 40.732338,
+      "lng": -74.000495,
+      "routes": [
+        "B",
+        "D",
+        "F",
+        "M"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "E01",
+      "complexId": "624",
+      "name": "World Trade Center",
+      "lat": 40.712582,
+      "lng": -74.009781,
+      "routes": [
+        "E"
+      ],
+      "ada": 1,
+      "borough": "M"
+    },
+    {
+      "id": "138",
+      "complexId": "328",
+      "name": "WTC Cortlandt",
+      "lat": 40.711835,
+      "lng": -74.012188,
+      "routes": [
+        "1"
+      ],
+      "ada": 1,
+      "borough": "M"
+    }
+  ],
+  "rideEdges": [
+    {
+      "from": "142",
+      "to": "138",
+      "route": "1",
+      "minutes": 3,
+      "via": [
+        "Rector St"
+      ]
+    },
+    {
+      "from": "138",
+      "to": "137",
+      "route": "1",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "137",
+      "to": "132",
+      "route": "1",
+      "minutes": 6.5,
+      "via": [
+        "Franklin St",
+        "Canal St",
+        "Houston St",
+        "Christopher St-Stonewall"
+      ]
+    },
+    {
+      "from": "132",
+      "to": "128",
+      "route": "1",
+      "minutes": 4.5,
+      "via": [
+        "18 St",
+        "23 St",
+        "28 St"
+      ]
+    },
+    {
+      "from": "128",
+      "to": "127",
+      "route": "1",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "127",
+      "to": "125",
+      "route": "1",
+      "minutes": 4,
+      "via": [
+        "50 St"
+      ]
+    },
+    {
+      "from": "125",
+      "to": "124",
+      "route": "1",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "124",
+      "to": "123",
+      "route": "1",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "123",
+      "to": "120",
+      "route": "1",
+      "minutes": 5,
+      "via": [
+        "79 St",
+        "86 St"
+      ]
+    },
+    {
+      "from": "120",
+      "to": "115",
+      "route": "1",
+      "minutes": 7.5,
+      "via": [
+        "103 St",
+        "Cathedral Pkwy (110 St)",
+        "116 St-Columbia University",
+        "125 St"
+      ]
+    },
+    {
+      "from": "115",
+      "to": "120",
+      "route": "1",
+      "minutes": 8,
+      "via": [
+        "125 St",
+        "116 St-Columbia University",
+        "Cathedral Pkwy (110 St)",
+        "103 St"
+      ]
+    },
+    {
+      "from": "120",
+      "to": "123",
+      "route": "1",
+      "minutes": 4.5,
+      "via": [
+        "86 St",
+        "79 St"
+      ]
+    },
+    {
+      "from": "123",
+      "to": "124",
+      "route": "1",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "124",
+      "to": "125",
+      "route": "1",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "125",
+      "to": "127",
+      "route": "1",
+      "minutes": 3.5,
+      "via": [
+        "50 St"
+      ]
+    },
+    {
+      "from": "127",
+      "to": "128",
+      "route": "1",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "128",
+      "to": "132",
+      "route": "1",
+      "minutes": 4.5,
+      "via": [
+        "28 St",
+        "23 St",
+        "18 St"
+      ]
+    },
+    {
+      "from": "132",
+      "to": "137",
+      "route": "1",
+      "minutes": 6.5,
+      "via": [
+        "Christopher St-Stonewall",
+        "Houston St",
+        "Canal St",
+        "Franklin St"
+      ]
+    },
+    {
+      "from": "137",
+      "to": "138",
+      "route": "1",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "138",
+      "to": "142",
+      "route": "1",
+      "minutes": 3.5,
+      "via": [
+        "Rector St"
+      ]
+    },
+    {
+      "from": "221",
+      "to": "222",
+      "route": "2",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "222",
+      "to": "224",
+      "route": "2",
+      "minutes": 3.5,
+      "via": []
+    },
+    {
+      "from": "224",
+      "to": "120",
+      "route": "2",
+      "minutes": 9,
+      "via": [
+        "125 St",
+        "116 St",
+        "110 St-Malcolm X Plaza"
+      ]
+    },
+    {
+      "from": "120",
+      "to": "123",
+      "route": "2",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "123",
+      "to": "127",
+      "route": "2",
+      "minutes": 4,
+      "via": []
+    },
+    {
+      "from": "127",
+      "to": "128",
+      "route": "2",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "128",
+      "to": "132",
+      "route": "2",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "132",
+      "to": "137",
+      "route": "2",
+      "minutes": 4.5,
+      "via": []
+    },
+    {
+      "from": "137",
+      "to": "229",
+      "route": "2",
+      "minutes": 3.5,
+      "via": [
+        "Park Place"
+      ]
+    },
+    {
+      "from": "229",
+      "to": "232",
+      "route": "2",
+      "minutes": 7,
+      "via": [
+        "Wall St",
+        "Clark St"
+      ]
+    },
+    {
+      "from": "232",
+      "to": "235",
+      "route": "2",
+      "minutes": 4,
+      "via": [
+        "Hoyt St",
+        "Nevins St"
+      ]
+    },
+    {
+      "from": "235",
+      "to": "232",
+      "route": "2",
+      "minutes": 4.5,
+      "via": [
+        "Nevins St",
+        "Hoyt St"
+      ]
+    },
+    {
+      "from": "232",
+      "to": "229",
+      "route": "2",
+      "minutes": 6.5,
+      "via": [
+        "Clark St",
+        "Wall St"
+      ]
+    },
+    {
+      "from": "229",
+      "to": "137",
+      "route": "2",
+      "minutes": 3.5,
+      "via": [
+        "Park Place"
+      ]
+    },
+    {
+      "from": "137",
+      "to": "132",
+      "route": "2",
+      "minutes": 4.5,
+      "via": []
+    },
+    {
+      "from": "132",
+      "to": "128",
+      "route": "2",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "128",
+      "to": "127",
+      "route": "2",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "127",
+      "to": "123",
+      "route": "2",
+      "minutes": 4.5,
+      "via": []
+    },
+    {
+      "from": "123",
+      "to": "120",
+      "route": "2",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "120",
+      "to": "224",
+      "route": "2",
+      "minutes": 9.5,
+      "via": [
+        "110 St-Malcolm X Plaza",
+        "116 St",
+        "125 St"
+      ]
+    },
+    {
+      "from": "224",
+      "to": "222",
+      "route": "2",
+      "minutes": 3.5,
+      "via": []
+    },
+    {
+      "from": "222",
+      "to": "221",
+      "route": "2",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "235",
+      "to": "232",
+      "route": "3",
+      "minutes": 4.5,
+      "via": [
+        "Nevins St",
+        "Hoyt St"
+      ]
+    },
+    {
+      "from": "232",
+      "to": "229",
+      "route": "3",
+      "minutes": 6.5,
+      "via": [
+        "Clark St",
+        "Wall St"
+      ]
+    },
+    {
+      "from": "229",
+      "to": "137",
+      "route": "3",
+      "minutes": 3.5,
+      "via": [
+        "Park Place"
+      ]
+    },
+    {
+      "from": "137",
+      "to": "132",
+      "route": "3",
+      "minutes": 4.5,
+      "via": []
+    },
+    {
+      "from": "132",
+      "to": "128",
+      "route": "3",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "128",
+      "to": "127",
+      "route": "3",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "127",
+      "to": "123",
+      "route": "3",
+      "minutes": 4.5,
+      "via": []
+    },
+    {
+      "from": "123",
+      "to": "120",
+      "route": "3",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "120",
+      "to": "224",
+      "route": "3",
+      "minutes": 9.5,
+      "via": [
+        "110 St-Malcolm X Plaza",
+        "116 St",
+        "125 St"
+      ]
+    },
+    {
+      "from": "224",
+      "to": "301",
+      "route": "3",
+      "minutes": 6.5,
+      "via": [
+        "145 St"
+      ]
+    },
+    {
+      "from": "301",
+      "to": "224",
+      "route": "3",
+      "minutes": 3.5,
+      "via": [
+        "145 St"
+      ]
+    },
+    {
+      "from": "224",
+      "to": "120",
+      "route": "3",
+      "minutes": 9,
+      "via": [
+        "125 St",
+        "116 St",
+        "110 St-Malcolm X Plaza"
+      ]
+    },
+    {
+      "from": "120",
+      "to": "123",
+      "route": "3",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "123",
+      "to": "127",
+      "route": "3",
+      "minutes": 4,
+      "via": []
+    },
+    {
+      "from": "127",
+      "to": "128",
+      "route": "3",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "128",
+      "to": "132",
+      "route": "3",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "132",
+      "to": "137",
+      "route": "3",
+      "minutes": 4.5,
+      "via": []
+    },
+    {
+      "from": "137",
+      "to": "229",
+      "route": "3",
+      "minutes": 3.5,
+      "via": [
+        "Park Place"
+      ]
+    },
+    {
+      "from": "229",
+      "to": "232",
+      "route": "3",
+      "minutes": 7,
+      "via": [
+        "Wall St",
+        "Clark St"
+      ]
+    },
+    {
+      "from": "232",
+      "to": "235",
+      "route": "3",
+      "minutes": 4,
+      "via": [
+        "Hoyt St",
+        "Nevins St"
+      ]
+    },
+    {
+      "from": "221",
+      "to": "222",
+      "route": "5",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "222",
+      "to": "621",
+      "route": "5",
+      "minutes": 5.5,
+      "via": [
+        "138 St-Grand Concourse"
+      ]
+    },
+    {
+      "from": "621",
+      "to": "631",
+      "route": "5",
+      "minutes": 10.5,
+      "via": [
+        "86 St",
+        "59 St"
+      ]
+    },
+    {
+      "from": "631",
+      "to": "640",
+      "route": "5",
+      "minutes": 9,
+      "via": [
+        "14 St-Union Sq"
+      ]
+    },
+    {
+      "from": "640",
+      "to": "418",
+      "route": "5",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "418",
+      "to": "420",
+      "route": "5",
+      "minutes": 2.5,
+      "via": [
+        "Wall St"
+      ]
+    },
+    {
+      "from": "420",
+      "to": "423",
+      "route": "5",
+      "minutes": 5,
+      "via": []
+    },
+    {
+      "from": "423",
+      "to": "235",
+      "route": "5",
+      "minutes": 3.5,
+      "via": [
+        "Nevins St"
+      ]
+    },
+    {
+      "from": "235",
+      "to": "423",
+      "route": "5",
+      "minutes": 3,
+      "via": [
+        "Nevins St"
+      ]
+    },
+    {
+      "from": "423",
+      "to": "420",
+      "route": "5",
+      "minutes": 5,
+      "via": []
+    },
+    {
+      "from": "420",
+      "to": "418",
+      "route": "5",
+      "minutes": 2.5,
+      "via": [
+        "Wall St"
+      ]
+    },
+    {
+      "from": "418",
+      "to": "640",
+      "route": "5",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "640",
+      "to": "631",
+      "route": "5",
+      "minutes": 8,
+      "via": [
+        "14 St-Union Sq"
+      ]
+    },
+    {
+      "from": "631",
+      "to": "621",
+      "route": "5",
+      "minutes": 11,
+      "via": [
+        "59 St",
+        "86 St"
+      ]
+    },
+    {
+      "from": "621",
+      "to": "222",
+      "route": "5",
+      "minutes": 6,
+      "via": [
+        "138 St-Grand Concourse"
+      ]
+    },
+    {
+      "from": "222",
+      "to": "221",
+      "route": "5",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "640",
+      "to": "639",
+      "route": "6",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "639",
+      "to": "637",
+      "route": "6",
+      "minutes": 2.5,
+      "via": [
+        "Spring St"
+      ]
+    },
+    {
+      "from": "637",
+      "to": "634",
+      "route": "6",
+      "minutes": 5,
+      "via": [
+        "Astor Pl",
+        "14 St-Union Sq"
+      ]
+    },
+    {
+      "from": "634",
+      "to": "631",
+      "route": "6",
+      "minutes": 4,
+      "via": [
+        "28 St",
+        "33 St"
+      ]
+    },
+    {
+      "from": "631",
+      "to": "630",
+      "route": "6",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "630",
+      "to": "628",
+      "route": "6",
+      "minutes": 3,
+      "via": [
+        "59 St"
+      ]
+    },
+    {
+      "from": "628",
+      "to": "621",
+      "route": "6",
+      "minutes": 11,
+      "via": [
+        "77 St",
+        "86 St",
+        "96 St",
+        "103 St",
+        "110 St",
+        "116 St"
+      ]
+    },
+    {
+      "from": "621",
+      "to": "628",
+      "route": "6X",
+      "minutes": 11.5,
+      "via": [
+        "116 St",
+        "110 St",
+        "103 St",
+        "96 St",
+        "86 St",
+        "77 St"
+      ]
+    },
+    {
+      "from": "628",
+      "to": "630",
+      "route": "6X",
+      "minutes": 3.5,
+      "via": [
+        "59 St"
+      ]
+    },
+    {
+      "from": "630",
+      "to": "631",
+      "route": "6X",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "631",
+      "to": "634",
+      "route": "6X",
+      "minutes": 4.5,
+      "via": [
+        "33 St",
+        "28 St"
+      ]
+    },
+    {
+      "from": "634",
+      "to": "637",
+      "route": "6X",
+      "minutes": 5,
+      "via": [
+        "14 St-Union Sq",
+        "Astor Pl"
+      ]
+    },
+    {
+      "from": "637",
+      "to": "639",
+      "route": "6X",
+      "minutes": 2.5,
+      "via": [
+        "Spring St"
+      ]
+    },
+    {
+      "from": "639",
+      "to": "640",
+      "route": "6X",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "621",
+      "to": "628",
+      "route": "6",
+      "minutes": 11.5,
+      "via": [
+        "116 St",
+        "110 St",
+        "103 St",
+        "96 St",
+        "86 St",
+        "77 St"
+      ]
+    },
+    {
+      "from": "628",
+      "to": "630",
+      "route": "6",
+      "minutes": 3.5,
+      "via": [
+        "59 St"
+      ]
+    },
+    {
+      "from": "630",
+      "to": "631",
+      "route": "6",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "631",
+      "to": "634",
+      "route": "6",
+      "minutes": 4.5,
+      "via": [
+        "33 St",
+        "28 St"
+      ]
+    },
+    {
+      "from": "634",
+      "to": "637",
+      "route": "6",
+      "minutes": 5,
+      "via": [
+        "14 St-Union Sq",
+        "Astor Pl"
+      ]
+    },
+    {
+      "from": "637",
+      "to": "639",
+      "route": "6",
+      "minutes": 2.5,
+      "via": [
+        "Spring St"
+      ]
+    },
+    {
+      "from": "639",
+      "to": "640",
+      "route": "6",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "640",
+      "to": "639",
+      "route": "6X",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "639",
+      "to": "637",
+      "route": "6X",
+      "minutes": 2.5,
+      "via": [
+        "Spring St"
+      ]
+    },
+    {
+      "from": "637",
+      "to": "634",
+      "route": "6X",
+      "minutes": 5,
+      "via": [
+        "Astor Pl",
+        "14 St-Union Sq"
+      ]
+    },
+    {
+      "from": "634",
+      "to": "631",
+      "route": "6X",
+      "minutes": 4,
+      "via": [
+        "28 St",
+        "33 St"
+      ]
+    },
+    {
+      "from": "631",
+      "to": "630",
+      "route": "6X",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "630",
+      "to": "628",
+      "route": "6X",
+      "minutes": 3,
+      "via": [
+        "59 St"
+      ]
+    },
+    {
+      "from": "628",
+      "to": "621",
+      "route": "6X",
+      "minutes": 11.5,
+      "via": [
+        "77 St",
+        "86 St",
+        "96 St",
+        "103 St",
+        "110 St",
+        "116 St"
+      ]
+    },
+    {
+      "from": "901",
+      "to": "902",
+      "route": "GS",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "902",
+      "to": "901",
+      "route": "GS",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "A48",
+      "to": "A41",
+      "route": "A",
+      "minutes": 9.5,
+      "via": [
+        "Nostrand Av",
+        "Hoyt-Schermerhorn Sts"
+      ]
+    },
+    {
+      "from": "A41",
+      "to": "A38",
+      "route": "A",
+      "minutes": 5,
+      "via": [
+        "High St"
+      ]
+    },
+    {
+      "from": "A38",
+      "to": "A32",
+      "route": "A",
+      "minutes": 6,
+      "via": [
+        "Chambers St",
+        "Canal St"
+      ]
+    },
+    {
+      "from": "A32",
+      "to": "A31",
+      "route": "A",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "A31",
+      "to": "A28",
+      "route": "A",
+      "minutes": 3.5,
+      "via": []
+    },
+    {
+      "from": "A28",
+      "to": "A27",
+      "route": "A",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "A27",
+      "to": "A24",
+      "route": "A",
+      "minutes": 3.5,
+      "via": []
+    },
+    {
+      "from": "A24",
+      "to": "A15",
+      "route": "A",
+      "minutes": 7.5,
+      "via": []
+    },
+    {
+      "from": "A15",
+      "to": "A24",
+      "route": "A",
+      "minutes": 8,
+      "via": []
+    },
+    {
+      "from": "A24",
+      "to": "A27",
+      "route": "A",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "A27",
+      "to": "A28",
+      "route": "A",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "A28",
+      "to": "A31",
+      "route": "A",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "A31",
+      "to": "A32",
+      "route": "A",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "A32",
+      "to": "A38",
+      "route": "A",
+      "minutes": 6,
+      "via": [
+        "Canal St",
+        "Chambers St"
+      ]
+    },
+    {
+      "from": "A38",
+      "to": "A41",
+      "route": "A",
+      "minutes": 5.5,
+      "via": [
+        "High St"
+      ]
+    },
+    {
+      "from": "A41",
+      "to": "A48",
+      "route": "A",
+      "minutes": 8.5,
+      "via": [
+        "Hoyt-Schermerhorn Sts",
+        "Nostrand Av"
+      ]
+    },
+    {
+      "from": "D24",
+      "to": "R30",
+      "route": "B",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "R30",
+      "to": "D21",
+      "route": "B",
+      "minutes": 10,
+      "via": [
+        "Grand St"
+      ]
+    },
+    {
+      "from": "D21",
+      "to": "D20",
+      "route": "B",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "D20",
+      "to": "D17",
+      "route": "B",
+      "minutes": 3.5,
+      "via": []
+    },
+    {
+      "from": "D17",
+      "to": "D15",
+      "route": "B",
+      "minutes": 3,
+      "via": [
+        "42 St-Bryant Pk"
+      ]
+    },
+    {
+      "from": "D15",
+      "to": "A24",
+      "route": "B",
+      "minutes": 4,
+      "via": [
+        "7 Av"
+      ]
+    },
+    {
+      "from": "A24",
+      "to": "A15",
+      "route": "B",
+      "minutes": 12.5,
+      "via": [
+        "72 St",
+        "81 St-Museum of Natural History",
+        "86 St",
+        "96 St",
+        "103 St",
+        "Cathedral Pkwy (110 St)",
+        "116 St"
+      ]
+    },
+    {
+      "from": "A15",
+      "to": "D11",
+      "route": "B",
+      "minutes": 8.5,
+      "via": [
+        "135 St",
+        "145 St",
+        "155 St"
+      ]
+    },
+    {
+      "from": "A15",
+      "to": "A24",
+      "route": "B",
+      "minutes": 13,
+      "via": [
+        "116 St",
+        "Cathedral Pkwy (110 St)",
+        "103 St",
+        "96 St",
+        "86 St",
+        "81 St-Museum of Natural History",
+        "72 St"
+      ]
+    },
+    {
+      "from": "A24",
+      "to": "D15",
+      "route": "B",
+      "minutes": 3.5,
+      "via": [
+        "7 Av"
+      ]
+    },
+    {
+      "from": "D15",
+      "to": "D17",
+      "route": "B",
+      "minutes": 3,
+      "via": [
+        "42 St-Bryant Pk"
+      ]
+    },
+    {
+      "from": "D17",
+      "to": "D20",
+      "route": "B",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "D20",
+      "to": "D21",
+      "route": "B",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "D21",
+      "to": "R30",
+      "route": "B",
+      "minutes": 10,
+      "via": [
+        "Grand St"
+      ]
+    },
+    {
+      "from": "R30",
+      "to": "D24",
+      "route": "B",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "D11",
+      "to": "A15",
+      "route": "B",
+      "minutes": 8.5,
+      "via": [
+        "155 St",
+        "145 St",
+        "135 St"
+      ]
+    },
+    {
+      "from": "A48",
+      "to": "A45",
+      "route": "C",
+      "minutes": 4.5,
+      "via": [
+        "Kingston-Throop Avs",
+        "Nostrand Av"
+      ]
+    },
+    {
+      "from": "A45",
+      "to": "A41",
+      "route": "C",
+      "minutes": 7.5,
+      "via": [
+        "Clinton-Washington Avs",
+        "Lafayette Av",
+        "Hoyt-Schermerhorn Sts"
+      ]
+    },
+    {
+      "from": "A41",
+      "to": "A38",
+      "route": "C",
+      "minutes": 5,
+      "via": [
+        "High St"
+      ]
+    },
+    {
+      "from": "A38",
+      "to": "A32",
+      "route": "C",
+      "minutes": 8,
+      "via": [
+        "Chambers St",
+        "Canal St",
+        "Spring St"
+      ]
+    },
+    {
+      "from": "A32",
+      "to": "A31",
+      "route": "C",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "A31",
+      "to": "A28",
+      "route": "C",
+      "minutes": 3,
+      "via": [
+        "23 St"
+      ]
+    },
+    {
+      "from": "A28",
+      "to": "A27",
+      "route": "C",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "A27",
+      "to": "A24",
+      "route": "C",
+      "minutes": 5,
+      "via": [
+        "50 St"
+      ]
+    },
+    {
+      "from": "A24",
+      "to": "A15",
+      "route": "C",
+      "minutes": 12.5,
+      "via": [
+        "72 St",
+        "81 St-Museum of Natural History",
+        "86 St",
+        "96 St",
+        "103 St",
+        "Cathedral Pkwy (110 St)",
+        "116 St"
+      ]
+    },
+    {
+      "from": "A15",
+      "to": "A24",
+      "route": "C",
+      "minutes": 13,
+      "via": [
+        "116 St",
+        "Cathedral Pkwy (110 St)",
+        "103 St",
+        "96 St",
+        "86 St",
+        "81 St-Museum of Natural History",
+        "72 St"
+      ]
+    },
+    {
+      "from": "A24",
+      "to": "A27",
+      "route": "C",
+      "minutes": 4,
+      "via": [
+        "50 St"
+      ]
+    },
+    {
+      "from": "A27",
+      "to": "A28",
+      "route": "C",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "A28",
+      "to": "A31",
+      "route": "C",
+      "minutes": 3,
+      "via": [
+        "23 St"
+      ]
+    },
+    {
+      "from": "A31",
+      "to": "A32",
+      "route": "C",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "A32",
+      "to": "A38",
+      "route": "C",
+      "minutes": 7.5,
+      "via": [
+        "Spring St",
+        "Canal St",
+        "Chambers St"
+      ]
+    },
+    {
+      "from": "A38",
+      "to": "A41",
+      "route": "C",
+      "minutes": 5.5,
+      "via": [
+        "High St"
+      ]
+    },
+    {
+      "from": "A41",
+      "to": "A45",
+      "route": "C",
+      "minutes": 7,
+      "via": [
+        "Hoyt-Schermerhorn Sts",
+        "Lafayette Av",
+        "Clinton-Washington Avs"
+      ]
+    },
+    {
+      "from": "A45",
+      "to": "A48",
+      "route": "C",
+      "minutes": 4.5,
+      "via": [
+        "Nostrand Av",
+        "Kingston-Throop Avs"
+      ]
+    },
+    {
+      "from": "D11",
+      "to": "A15",
+      "route": "D",
+      "minutes": 8,
+      "via": [
+        "155 St",
+        "145 St"
+      ]
+    },
+    {
+      "from": "A15",
+      "to": "A24",
+      "route": "D",
+      "minutes": 8,
+      "via": []
+    },
+    {
+      "from": "A24",
+      "to": "D15",
+      "route": "D",
+      "minutes": 3.5,
+      "via": [
+        "7 Av"
+      ]
+    },
+    {
+      "from": "D15",
+      "to": "D17",
+      "route": "D",
+      "minutes": 3,
+      "via": [
+        "42 St-Bryant Pk"
+      ]
+    },
+    {
+      "from": "D17",
+      "to": "D20",
+      "route": "D",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "D20",
+      "to": "D21",
+      "route": "D",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "D21",
+      "to": "R31",
+      "route": "D",
+      "minutes": 12.5,
+      "via": [
+        "Grand St"
+      ]
+    },
+    {
+      "from": "R31",
+      "to": "D21",
+      "route": "D",
+      "minutes": 12.5,
+      "via": [
+        "Grand St"
+      ]
+    },
+    {
+      "from": "D21",
+      "to": "D20",
+      "route": "D",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "D20",
+      "to": "D17",
+      "route": "D",
+      "minutes": 3.5,
+      "via": []
+    },
+    {
+      "from": "D17",
+      "to": "D15",
+      "route": "D",
+      "minutes": 3,
+      "via": [
+        "42 St-Bryant Pk"
+      ]
+    },
+    {
+      "from": "D15",
+      "to": "A24",
+      "route": "D",
+      "minutes": 4,
+      "via": [
+        "7 Av"
+      ]
+    },
+    {
+      "from": "A24",
+      "to": "A15",
+      "route": "D",
+      "minutes": 7.5,
+      "via": []
+    },
+    {
+      "from": "A15",
+      "to": "D11",
+      "route": "D",
+      "minutes": 8,
+      "via": [
+        "145 St",
+        "155 St"
+      ]
+    },
+    {
+      "from": "E01",
+      "to": "A32",
+      "route": "E",
+      "minutes": 5.5,
+      "via": [
+        "Canal St",
+        "Spring St"
+      ]
+    },
+    {
+      "from": "A32",
+      "to": "A31",
+      "route": "E",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "A31",
+      "to": "A28",
+      "route": "E",
+      "minutes": 3.5,
+      "via": [
+        "23 St"
+      ]
+    },
+    {
+      "from": "A28",
+      "to": "A27",
+      "route": "E",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "A27",
+      "to": "F11",
+      "route": "E",
+      "minutes": 6.5,
+      "via": [
+        "50 St",
+        "7 Av",
+        "5 Av/53 St"
+      ]
+    },
+    {
+      "from": "F11",
+      "to": "G21",
+      "route": "E",
+      "minutes": 5,
+      "via": [
+        "Court Sq-23 St"
+      ]
+    },
+    {
+      "from": "G21",
+      "to": "F11",
+      "route": "E",
+      "minutes": 4.5,
+      "via": [
+        "Court Sq-23 St"
+      ]
+    },
+    {
+      "from": "F11",
+      "to": "A27",
+      "route": "E",
+      "minutes": 7.5,
+      "via": [
+        "5 Av/53 St",
+        "7 Av",
+        "50 St"
+      ]
+    },
+    {
+      "from": "A27",
+      "to": "A28",
+      "route": "E",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "A28",
+      "to": "A31",
+      "route": "E",
+      "minutes": 3.5,
+      "via": [
+        "23 St"
+      ]
+    },
+    {
+      "from": "A31",
+      "to": "A32",
+      "route": "E",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "A32",
+      "to": "E01",
+      "route": "E",
+      "minutes": 5.5,
+      "via": [
+        "Spring St",
+        "Canal St"
+      ]
+    },
+    {
+      "from": "G21",
+      "to": "F11",
+      "route": "F",
+      "minutes": 4.5,
+      "via": [
+        "Court Sq-23 St"
+      ]
+    },
+    {
+      "from": "F11",
+      "to": "D15",
+      "route": "F",
+      "minutes": 4,
+      "via": [
+        "5 Av/53 St"
+      ]
+    },
+    {
+      "from": "D15",
+      "to": "D17",
+      "route": "F",
+      "minutes": 3,
+      "via": [
+        "42 St-Bryant Pk"
+      ]
+    },
+    {
+      "from": "D17",
+      "to": "D19",
+      "route": "F",
+      "minutes": 3.5,
+      "via": [
+        "23 St"
+      ]
+    },
+    {
+      "from": "D19",
+      "to": "D20",
+      "route": "F",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "D20",
+      "to": "D21",
+      "route": "F",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "D21",
+      "to": "A41",
+      "route": "F",
+      "minutes": 9,
+      "via": [
+        "2 Av",
+        "Delancey St-Essex St",
+        "East Broadway",
+        "York St"
+      ]
+    },
+    {
+      "from": "A41",
+      "to": "D21",
+      "route": "F",
+      "minutes": 9,
+      "via": [
+        "York St",
+        "East Broadway",
+        "Delancey St-Essex St",
+        "2 Av"
+      ]
+    },
+    {
+      "from": "D21",
+      "to": "D20",
+      "route": "F",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "D20",
+      "to": "D19",
+      "route": "F",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "D19",
+      "to": "D17",
+      "route": "F",
+      "minutes": 3.5,
+      "via": [
+        "23 St"
+      ]
+    },
+    {
+      "from": "D17",
+      "to": "D15",
+      "route": "F",
+      "minutes": 3,
+      "via": [
+        "42 St-Bryant Pk"
+      ]
+    },
+    {
+      "from": "D15",
+      "to": "F11",
+      "route": "F",
+      "minutes": 4,
+      "via": [
+        "5 Av/53 St"
+      ]
+    },
+    {
+      "from": "F11",
+      "to": "G21",
+      "route": "F",
+      "minutes": 5,
+      "via": [
+        "Court Sq-23 St"
+      ]
+    },
+    {
+      "from": "G29",
+      "to": "G26",
+      "route": "G",
+      "minutes": 4.5,
+      "via": [
+        "Nassau Av"
+      ]
+    },
+    {
+      "from": "G26",
+      "to": "G22",
+      "route": "G",
+      "minutes": 4.5,
+      "via": [
+        "21 St"
+      ]
+    },
+    {
+      "from": "G22",
+      "to": "G26",
+      "route": "G",
+      "minutes": 4.5,
+      "via": [
+        "21 St"
+      ]
+    },
+    {
+      "from": "G26",
+      "to": "G29",
+      "route": "G",
+      "minutes": 4,
+      "via": [
+        "Nassau Av"
+      ]
+    },
+    {
+      "from": "M16",
+      "to": "M21",
+      "route": "J",
+      "minutes": 12,
+      "via": [
+        "Delancey St-Essex St",
+        "Bowery",
+        "Canal St"
+      ]
+    },
+    {
+      "from": "M21",
+      "to": "M22",
+      "route": "J",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "M22",
+      "to": "M21",
+      "route": "J",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "M21",
+      "to": "M16",
+      "route": "J",
+      "minutes": 12,
+      "via": [
+        "Canal St",
+        "Bowery",
+        "Delancey St-Essex St"
+      ]
+    },
+    {
+      "from": "M16",
+      "to": "M12",
+      "route": "J",
+      "minutes": 4.5,
+      "via": [
+        "Hewes St",
+        "Lorimer St"
+      ]
+    },
+    {
+      "from": "M12",
+      "to": "M16",
+      "route": "J",
+      "minutes": 4,
+      "via": [
+        "Lorimer St",
+        "Hewes St"
+      ]
+    },
+    {
+      "from": "L12",
+      "to": "L10",
+      "route": "L",
+      "minutes": 2.5,
+      "via": [
+        "Graham Av"
+      ]
+    },
+    {
+      "from": "L10",
+      "to": "L08",
+      "route": "L",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "L08",
+      "to": "L06",
+      "route": "L",
+      "minutes": 3.5,
+      "via": []
+    },
+    {
+      "from": "L06",
+      "to": "L03",
+      "route": "L",
+      "minutes": 2.5,
+      "via": [
+        "3 Av"
+      ]
+    },
+    {
+      "from": "L03",
+      "to": "L02",
+      "route": "L",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "L02",
+      "to": "L01",
+      "route": "L",
+      "minutes": 1,
+      "via": []
+    },
+    {
+      "from": "L01",
+      "to": "L02",
+      "route": "L",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "L02",
+      "to": "L03",
+      "route": "L",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "L03",
+      "to": "L06",
+      "route": "L",
+      "minutes": 2.5,
+      "via": [
+        "3 Av"
+      ]
+    },
+    {
+      "from": "L06",
+      "to": "L08",
+      "route": "L",
+      "minutes": 3.5,
+      "via": []
+    },
+    {
+      "from": "L08",
+      "to": "L10",
+      "route": "L",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "L10",
+      "to": "L12",
+      "route": "L",
+      "minutes": 2.5,
+      "via": [
+        "Graham Av"
+      ]
+    },
+    {
+      "from": "B04",
+      "to": "B06",
+      "route": "M",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "B06",
+      "to": "B08",
+      "route": "M",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "B08",
+      "to": "B10",
+      "route": "M",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "B10",
+      "to": "D15",
+      "route": "M",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "D15",
+      "to": "D17",
+      "route": "M",
+      "minutes": 3,
+      "via": [
+        "42 St-Bryant Pk"
+      ]
+    },
+    {
+      "from": "D17",
+      "to": "D19",
+      "route": "M",
+      "minutes": 3.5,
+      "via": [
+        "23 St"
+      ]
+    },
+    {
+      "from": "D19",
+      "to": "D20",
+      "route": "M",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "D20",
+      "to": "D21",
+      "route": "M",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "D21",
+      "to": "M16",
+      "route": "M",
+      "minutes": 10.5,
+      "via": [
+        "Delancey St-Essex St"
+      ]
+    },
+    {
+      "from": "M16",
+      "to": "M12",
+      "route": "M",
+      "minutes": 4.5,
+      "via": [
+        "Hewes St",
+        "Lorimer St"
+      ]
+    },
+    {
+      "from": "M12",
+      "to": "M16",
+      "route": "M",
+      "minutes": 4,
+      "via": [
+        "Lorimer St",
+        "Hewes St"
+      ]
+    },
+    {
+      "from": "M16",
+      "to": "D21",
+      "route": "M",
+      "minutes": 11,
+      "via": [
+        "Delancey St-Essex St"
+      ]
+    },
+    {
+      "from": "D21",
+      "to": "D20",
+      "route": "M",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "D20",
+      "to": "D19",
+      "route": "M",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "D19",
+      "to": "D17",
+      "route": "M",
+      "minutes": 3.5,
+      "via": [
+        "23 St"
+      ]
+    },
+    {
+      "from": "D17",
+      "to": "D15",
+      "route": "M",
+      "minutes": 3,
+      "via": [
+        "42 St-Bryant Pk"
+      ]
+    },
+    {
+      "from": "D15",
+      "to": "B10",
+      "route": "M",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "B10",
+      "to": "B08",
+      "route": "M",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "B08",
+      "to": "B06",
+      "route": "M",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "B06",
+      "to": "B04",
+      "route": "M",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "R25",
+      "to": "R20",
+      "route": "W",
+      "minutes": 10,
+      "via": [
+        "City Hall",
+        "Canal St",
+        "Prince St",
+        "8 St-NYU"
+      ]
+    },
+    {
+      "from": "R20",
+      "to": "R17",
+      "route": "W",
+      "minutes": 4.5,
+      "via": [
+        "23 St",
+        "28 St"
+      ]
+    },
+    {
+      "from": "R17",
+      "to": "R16",
+      "route": "W",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "R16",
+      "to": "R14",
+      "route": "W",
+      "minutes": 3.5,
+      "via": [
+        "49 St"
+      ]
+    },
+    {
+      "from": "R14",
+      "to": "R09",
+      "route": "W",
+      "minutes": 8,
+      "via": [
+        "5 Av/59 St",
+        "Lexington Av/59 St"
+      ]
+    },
+    {
+      "from": "R09",
+      "to": "R03",
+      "route": "W",
+      "minutes": 8.5,
+      "via": [
+        "39 Av-Dutch Kills",
+        "36 Av",
+        "Broadway",
+        "30 Av"
+      ]
+    },
+    {
+      "from": "R31",
+      "to": "R20",
+      "route": "N",
+      "minutes": 15,
+      "via": [
+        "Canal St"
+      ]
+    },
+    {
+      "from": "R20",
+      "to": "R17",
+      "route": "N",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "R17",
+      "to": "R16",
+      "route": "N",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "R16",
+      "to": "R14",
+      "route": "N",
+      "minutes": 3.5,
+      "via": [
+        "49 St"
+      ]
+    },
+    {
+      "from": "R14",
+      "to": "R09",
+      "route": "N",
+      "minutes": 8,
+      "via": [
+        "5 Av/59 St",
+        "Lexington Av/59 St"
+      ]
+    },
+    {
+      "from": "R09",
+      "to": "R03",
+      "route": "N",
+      "minutes": 8.5,
+      "via": [
+        "39 Av-Dutch Kills",
+        "36 Av",
+        "Broadway",
+        "30 Av"
+      ]
+    },
+    {
+      "from": "R03",
+      "to": "R09",
+      "route": "N",
+      "minutes": 8.5,
+      "via": [
+        "30 Av",
+        "Broadway",
+        "36 Av",
+        "39 Av-Dutch Kills"
+      ]
+    },
+    {
+      "from": "R09",
+      "to": "R14",
+      "route": "N",
+      "minutes": 9,
+      "via": [
+        "Lexington Av/59 St",
+        "5 Av/59 St"
+      ]
+    },
+    {
+      "from": "R14",
+      "to": "R16",
+      "route": "N",
+      "minutes": 3.5,
+      "via": [
+        "49 St"
+      ]
+    },
+    {
+      "from": "R16",
+      "to": "R17",
+      "route": "N",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "R17",
+      "to": "R20",
+      "route": "N",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "R20",
+      "to": "R31",
+      "route": "N",
+      "minutes": 15,
+      "via": [
+        "Canal St"
+      ]
+    },
+    {
+      "from": "R03",
+      "to": "R09",
+      "route": "W",
+      "minutes": 8.5,
+      "via": [
+        "30 Av",
+        "Broadway",
+        "36 Av",
+        "39 Av-Dutch Kills"
+      ]
+    },
+    {
+      "from": "R09",
+      "to": "R14",
+      "route": "W",
+      "minutes": 9,
+      "via": [
+        "Lexington Av/59 St",
+        "5 Av/59 St"
+      ]
+    },
+    {
+      "from": "R14",
+      "to": "R16",
+      "route": "W",
+      "minutes": 3.5,
+      "via": [
+        "49 St"
+      ]
+    },
+    {
+      "from": "R16",
+      "to": "R17",
+      "route": "W",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "R17",
+      "to": "R20",
+      "route": "W",
+      "minutes": 4.5,
+      "via": [
+        "28 St",
+        "23 St"
+      ]
+    },
+    {
+      "from": "R20",
+      "to": "R25",
+      "route": "W",
+      "minutes": 9.5,
+      "via": [
+        "8 St-NYU",
+        "Prince St",
+        "Canal St",
+        "City Hall"
+      ]
+    },
+    {
+      "from": "D24",
+      "to": "R30",
+      "route": "Q",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "R30",
+      "to": "R20",
+      "route": "Q",
+      "minutes": 12.5,
+      "via": [
+        "Canal St"
+      ]
+    },
+    {
+      "from": "R20",
+      "to": "R17",
+      "route": "Q",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "R17",
+      "to": "R16",
+      "route": "Q",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "R16",
+      "to": "R14",
+      "route": "Q",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "R14",
+      "to": "B08",
+      "route": "Q",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "B08",
+      "to": "Q03",
+      "route": "Q",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "Q03",
+      "to": "Q04",
+      "route": "Q",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "Q04",
+      "to": "Q05",
+      "route": "Q",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "Q05",
+      "to": "Q04",
+      "route": "Q",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "Q04",
+      "to": "Q03",
+      "route": "Q",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "Q03",
+      "to": "B08",
+      "route": "Q",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "B08",
+      "to": "R14",
+      "route": "Q",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "R14",
+      "to": "R16",
+      "route": "Q",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "R16",
+      "to": "R17",
+      "route": "Q",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "R17",
+      "to": "R20",
+      "route": "Q",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "R20",
+      "to": "R30",
+      "route": "Q",
+      "minutes": 12.5,
+      "via": [
+        "Canal St"
+      ]
+    },
+    {
+      "from": "R30",
+      "to": "D24",
+      "route": "Q",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "R31",
+      "to": "R30",
+      "route": "R",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "R30",
+      "to": "R29",
+      "route": "R",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "R29",
+      "to": "R25",
+      "route": "R",
+      "minutes": 9,
+      "via": [
+        "Court St",
+        "Whitehall St-South Ferry",
+        "Rector St"
+      ]
+    },
+    {
+      "from": "R25",
+      "to": "R20",
+      "route": "R",
+      "minutes": 10,
+      "via": [
+        "City Hall",
+        "Canal St",
+        "Prince St",
+        "8 St-NYU"
+      ]
+    },
+    {
+      "from": "R20",
+      "to": "R17",
+      "route": "R",
+      "minutes": 4.5,
+      "via": [
+        "23 St",
+        "28 St"
+      ]
+    },
+    {
+      "from": "R17",
+      "to": "R16",
+      "route": "R",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "R16",
+      "to": "R14",
+      "route": "R",
+      "minutes": 3.5,
+      "via": [
+        "49 St"
+      ]
+    },
+    {
+      "from": "R14",
+      "to": "G21",
+      "route": "R",
+      "minutes": 10,
+      "via": [
+        "5 Av/59 St",
+        "Lexington Av/59 St"
+      ]
+    },
+    {
+      "from": "G21",
+      "to": "R14",
+      "route": "R",
+      "minutes": 10,
+      "via": [
+        "Lexington Av/59 St",
+        "5 Av/59 St"
+      ]
+    },
+    {
+      "from": "R14",
+      "to": "R16",
+      "route": "R",
+      "minutes": 3.5,
+      "via": [
+        "49 St"
+      ]
+    },
+    {
+      "from": "R16",
+      "to": "R17",
+      "route": "R",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "R17",
+      "to": "R20",
+      "route": "R",
+      "minutes": 4.5,
+      "via": [
+        "28 St",
+        "23 St"
+      ]
+    },
+    {
+      "from": "R20",
+      "to": "R25",
+      "route": "R",
+      "minutes": 9.5,
+      "via": [
+        "8 St-NYU",
+        "Prince St",
+        "Canal St",
+        "City Hall"
+      ]
+    },
+    {
+      "from": "R25",
+      "to": "R29",
+      "route": "R",
+      "minutes": 9.5,
+      "via": [
+        "Rector St",
+        "Whitehall St-South Ferry",
+        "Court St"
+      ]
+    },
+    {
+      "from": "R29",
+      "to": "R30",
+      "route": "R",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "R30",
+      "to": "R31",
+      "route": "R",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "414",
+      "to": "415",
+      "route": "4",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "415",
+      "to": "621",
+      "route": "4",
+      "minutes": 4.5,
+      "via": [
+        "138 St-Grand Concourse"
+      ]
+    },
+    {
+      "from": "621",
+      "to": "631",
+      "route": "4",
+      "minutes": 10.5,
+      "via": [
+        "86 St",
+        "59 St"
+      ]
+    },
+    {
+      "from": "631",
+      "to": "640",
+      "route": "4",
+      "minutes": 9,
+      "via": [
+        "14 St-Union Sq"
+      ]
+    },
+    {
+      "from": "640",
+      "to": "418",
+      "route": "4",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "418",
+      "to": "420",
+      "route": "4",
+      "minutes": 2.5,
+      "via": [
+        "Wall St"
+      ]
+    },
+    {
+      "from": "420",
+      "to": "423",
+      "route": "4",
+      "minutes": 5,
+      "via": []
+    },
+    {
+      "from": "423",
+      "to": "235",
+      "route": "4",
+      "minutes": 3.5,
+      "via": [
+        "Nevins St"
+      ]
+    },
+    {
+      "from": "235",
+      "to": "423",
+      "route": "4",
+      "minutes": 3,
+      "via": [
+        "Nevins St"
+      ]
+    },
+    {
+      "from": "423",
+      "to": "420",
+      "route": "4",
+      "minutes": 5,
+      "via": []
+    },
+    {
+      "from": "420",
+      "to": "418",
+      "route": "4",
+      "minutes": 2.5,
+      "via": [
+        "Wall St"
+      ]
+    },
+    {
+      "from": "418",
+      "to": "640",
+      "route": "4",
+      "minutes": 2,
+      "via": []
+    },
+    {
+      "from": "640",
+      "to": "631",
+      "route": "4",
+      "minutes": 8,
+      "via": [
+        "14 St-Union Sq"
+      ]
+    },
+    {
+      "from": "631",
+      "to": "621",
+      "route": "4",
+      "minutes": 11,
+      "via": [
+        "59 St",
+        "86 St"
+      ]
+    },
+    {
+      "from": "621",
+      "to": "415",
+      "route": "4",
+      "minutes": 4.5,
+      "via": [
+        "138 St-Grand Concourse"
+      ]
+    },
+    {
+      "from": "415",
+      "to": "414",
+      "route": "4",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "726",
+      "to": "725",
+      "route": "7",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "725",
+      "to": "723",
+      "route": "7",
+      "minutes": 3,
+      "via": [
+        "5 Av"
+      ]
+    },
+    {
+      "from": "723",
+      "to": "719",
+      "route": "7",
+      "minutes": 7.5,
+      "via": [
+        "Vernon Blvd-Jackson Av",
+        "Hunters Point Av"
+      ]
+    },
+    {
+      "from": "719",
+      "to": "718",
+      "route": "7",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "718",
+      "to": "719",
+      "route": "7",
+      "minutes": 1.5,
+      "via": []
+    },
+    {
+      "from": "719",
+      "to": "723",
+      "route": "7",
+      "minutes": 8,
+      "via": [
+        "Hunters Point Av",
+        "Vernon Blvd-Jackson Av"
+      ]
+    },
+    {
+      "from": "723",
+      "to": "725",
+      "route": "7",
+      "minutes": 3,
+      "via": [
+        "5 Av"
+      ]
+    },
+    {
+      "from": "725",
+      "to": "726",
+      "route": "7",
+      "minutes": 3,
+      "via": []
+    },
+    {
+      "from": "726",
+      "to": "725",
+      "route": "7X",
+      "minutes": 2.5,
+      "via": []
+    },
+    {
+      "from": "725",
+      "to": "723",
+      "route": "7X",
+      "minutes": 3,
+      "via": [
+        "5 Av"
+      ]
+    },
+    {
+      "from": "723",
+      "to": "719",
+      "route": "7X",
+      "minutes": 8,
+      "via": [
+        "Vernon Blvd-Jackson Av",
+        "Hunters Point Av"
+      ]
+    },
+    {
+      "from": "719",
+      "to": "718",
+      "route": "7X",
+      "minutes": 1.5,
+      "via": []
+    }
+  ],
+  "transferEdges": [
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "4",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "4",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "4",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "5",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "5",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "5",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "6",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "6",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "6",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "6X",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "6X",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "621",
+      "to": "621",
+      "fromRoute": "6X",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "A",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "A",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "A",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "B",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "B",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "B",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "C",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "C",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "C",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "D",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "D",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "A15",
+      "to": "A15",
+      "fromRoute": "D",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "224",
+      "to": "224",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "224",
+      "to": "224",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "132",
+      "to": "132",
+      "fromRoute": "1",
+      "toRoute": "2",
+      "minutes": 3
+    },
+    {
+      "from": "132",
+      "to": "132",
+      "fromRoute": "1",
+      "toRoute": "3",
+      "minutes": 3
+    },
+    {
+      "from": "132",
+      "to": "132",
+      "fromRoute": "2",
+      "toRoute": "1",
+      "minutes": 3
+    },
+    {
+      "from": "132",
+      "to": "132",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 3
+    },
+    {
+      "from": "132",
+      "to": "132",
+      "fromRoute": "3",
+      "toRoute": "1",
+      "minutes": 3
+    },
+    {
+      "from": "132",
+      "to": "132",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 3
+    },
+    {
+      "from": "132",
+      "to": "D19",
+      "fromRoute": "1",
+      "toRoute": "F",
+      "minutes": 8
+    },
+    {
+      "from": "132",
+      "to": "D19",
+      "fromRoute": "1",
+      "toRoute": "M",
+      "minutes": 8
+    },
+    {
+      "from": "132",
+      "to": "D19",
+      "fromRoute": "2",
+      "toRoute": "F",
+      "minutes": 8
+    },
+    {
+      "from": "132",
+      "to": "D19",
+      "fromRoute": "2",
+      "toRoute": "M",
+      "minutes": 8
+    },
+    {
+      "from": "132",
+      "to": "D19",
+      "fromRoute": "3",
+      "toRoute": "F",
+      "minutes": 8
+    },
+    {
+      "from": "132",
+      "to": "D19",
+      "fromRoute": "3",
+      "toRoute": "M",
+      "minutes": 8
+    },
+    {
+      "from": "132",
+      "to": "L02",
+      "fromRoute": "1",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "132",
+      "to": "L02",
+      "fromRoute": "2",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "132",
+      "to": "L02",
+      "fromRoute": "3",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "D19",
+      "to": "132",
+      "fromRoute": "F",
+      "toRoute": "1",
+      "minutes": 8
+    },
+    {
+      "from": "D19",
+      "to": "132",
+      "fromRoute": "F",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "D19",
+      "to": "132",
+      "fromRoute": "F",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "D19",
+      "to": "132",
+      "fromRoute": "M",
+      "toRoute": "1",
+      "minutes": 8
+    },
+    {
+      "from": "D19",
+      "to": "132",
+      "fromRoute": "M",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "D19",
+      "to": "132",
+      "fromRoute": "M",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "D19",
+      "to": "D19",
+      "fromRoute": "F",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "D19",
+      "to": "D19",
+      "fromRoute": "M",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "D19",
+      "to": "L02",
+      "fromRoute": "F",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "D19",
+      "to": "L02",
+      "fromRoute": "M",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "L02",
+      "to": "132",
+      "fromRoute": "L",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "L02",
+      "to": "132",
+      "fromRoute": "L",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "L02",
+      "to": "132",
+      "fromRoute": "L",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "L02",
+      "to": "D19",
+      "fromRoute": "L",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "L02",
+      "to": "D19",
+      "fromRoute": "L",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "A31",
+      "to": "A31",
+      "fromRoute": "A",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A31",
+      "to": "A31",
+      "fromRoute": "A",
+      "toRoute": "E",
+      "minutes": 3
+    },
+    {
+      "from": "A31",
+      "to": "A31",
+      "fromRoute": "C",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A31",
+      "to": "A31",
+      "fromRoute": "C",
+      "toRoute": "E",
+      "minutes": 3
+    },
+    {
+      "from": "A31",
+      "to": "A31",
+      "fromRoute": "E",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A31",
+      "to": "A31",
+      "fromRoute": "E",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A31",
+      "to": "L01",
+      "fromRoute": "A",
+      "toRoute": "L",
+      "minutes": 4.5
+    },
+    {
+      "from": "A31",
+      "to": "L01",
+      "fromRoute": "C",
+      "toRoute": "L",
+      "minutes": 4.5
+    },
+    {
+      "from": "A31",
+      "to": "L01",
+      "fromRoute": "E",
+      "toRoute": "L",
+      "minutes": 4.5
+    },
+    {
+      "from": "L01",
+      "to": "A31",
+      "fromRoute": "L",
+      "toRoute": "A",
+      "minutes": 4.5
+    },
+    {
+      "from": "L01",
+      "to": "A31",
+      "fromRoute": "L",
+      "toRoute": "C",
+      "minutes": 4.5
+    },
+    {
+      "from": "L01",
+      "to": "A31",
+      "fromRoute": "L",
+      "toRoute": "E",
+      "minutes": 4.5
+    },
+    {
+      "from": "L03",
+      "to": "R20",
+      "fromRoute": "L",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "L03",
+      "to": "R20",
+      "fromRoute": "L",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "L03",
+      "to": "R20",
+      "fromRoute": "L",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "L03",
+      "to": "R20",
+      "fromRoute": "L",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "R20",
+      "to": "L03",
+      "fromRoute": "N",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "R20",
+      "to": "L03",
+      "fromRoute": "Q",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "R20",
+      "to": "L03",
+      "fromRoute": "R",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "R20",
+      "to": "L03",
+      "fromRoute": "W",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "N",
+      "toRoute": "Q",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "N",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "N",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "Q",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "Q",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "Q",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "R",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "R",
+      "toRoute": "Q",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "R",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "W",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "W",
+      "toRoute": "Q",
+      "minutes": 3
+    },
+    {
+      "from": "R20",
+      "to": "R20",
+      "fromRoute": "W",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "222",
+      "to": "222",
+      "fromRoute": "2",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "222",
+      "to": "222",
+      "fromRoute": "5",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "222",
+      "to": "415",
+      "fromRoute": "2",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "222",
+      "to": "415",
+      "fromRoute": "5",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "415",
+      "to": "222",
+      "fromRoute": "4",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "415",
+      "to": "222",
+      "fromRoute": "4",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "414",
+      "to": "D11",
+      "fromRoute": "4",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "414",
+      "to": "D11",
+      "fromRoute": "4",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "D11",
+      "to": "414",
+      "fromRoute": "B",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "D11",
+      "to": "414",
+      "fromRoute": "D",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "D11",
+      "to": "D11",
+      "fromRoute": "B",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "D11",
+      "to": "D11",
+      "fromRoute": "D",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "634",
+      "to": "634",
+      "fromRoute": "6",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "634",
+      "to": "634",
+      "fromRoute": "6X",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "221",
+      "to": "221",
+      "fromRoute": "2",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "221",
+      "to": "221",
+      "fromRoute": "5",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "B",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "B",
+      "toRoute": "F",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "B",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "D",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "D",
+      "toRoute": "F",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "D",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "F",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "F",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "F",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "M",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "M",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "D17",
+      "fromRoute": "M",
+      "toRoute": "F",
+      "minutes": 3
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "B",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "B",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "B",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "B",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "D",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "D",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "D",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "D",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "F",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "F",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "F",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "F",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "M",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "M",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "M",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "D17",
+      "to": "R17",
+      "fromRoute": "M",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "N",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "N",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "N",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "N",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "Q",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "Q",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "Q",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "Q",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "R",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "R",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "R",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "R",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "W",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "W",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "W",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "D17",
+      "fromRoute": "W",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "N",
+      "toRoute": "Q",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "N",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "N",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "Q",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "Q",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "Q",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "R",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "R",
+      "toRoute": "Q",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "R",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "W",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "W",
+      "toRoute": "Q",
+      "minutes": 3
+    },
+    {
+      "from": "R17",
+      "to": "R17",
+      "fromRoute": "W",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "726",
+      "to": "726",
+      "fromRoute": "7",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "726",
+      "to": "726",
+      "fromRoute": "7X",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "128",
+      "to": "128",
+      "fromRoute": "1",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "128",
+      "to": "128",
+      "fromRoute": "1",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "128",
+      "to": "128",
+      "fromRoute": "2",
+      "toRoute": "1",
+      "minutes": 8
+    },
+    {
+      "from": "128",
+      "to": "128",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "128",
+      "to": "128",
+      "fromRoute": "3",
+      "toRoute": "1",
+      "minutes": 8
+    },
+    {
+      "from": "128",
+      "to": "128",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "A28",
+      "to": "A28",
+      "fromRoute": "A",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "A28",
+      "to": "A28",
+      "fromRoute": "A",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "A28",
+      "to": "A28",
+      "fromRoute": "C",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "A28",
+      "to": "A28",
+      "fromRoute": "C",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "A28",
+      "to": "A28",
+      "fromRoute": "E",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "A28",
+      "to": "A28",
+      "fromRoute": "E",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "A27",
+      "fromRoute": "A",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A27",
+      "to": "A27",
+      "fromRoute": "A",
+      "toRoute": "E",
+      "minutes": 3
+    },
+    {
+      "from": "A27",
+      "to": "A27",
+      "fromRoute": "C",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A27",
+      "to": "A27",
+      "fromRoute": "C",
+      "toRoute": "E",
+      "minutes": 3
+    },
+    {
+      "from": "A27",
+      "to": "A27",
+      "fromRoute": "E",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A27",
+      "to": "A27",
+      "fromRoute": "E",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A27",
+      "to": "127",
+      "fromRoute": "A",
+      "toRoute": "1",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "127",
+      "fromRoute": "A",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "127",
+      "fromRoute": "A",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "127",
+      "fromRoute": "C",
+      "toRoute": "1",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "127",
+      "fromRoute": "C",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "127",
+      "fromRoute": "C",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "127",
+      "fromRoute": "E",
+      "toRoute": "1",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "127",
+      "fromRoute": "E",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "127",
+      "fromRoute": "E",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "725",
+      "fromRoute": "A",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "A27",
+      "to": "725",
+      "fromRoute": "A",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "A27",
+      "to": "725",
+      "fromRoute": "C",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "A27",
+      "to": "725",
+      "fromRoute": "C",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "A27",
+      "to": "725",
+      "fromRoute": "E",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "A27",
+      "to": "725",
+      "fromRoute": "E",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "A27",
+      "to": "902",
+      "fromRoute": "A",
+      "toRoute": "GS",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "902",
+      "fromRoute": "C",
+      "toRoute": "GS",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "902",
+      "fromRoute": "E",
+      "toRoute": "GS",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "A",
+      "toRoute": "N",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "A",
+      "toRoute": "Q",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "A",
+      "toRoute": "R",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "A",
+      "toRoute": "W",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "C",
+      "toRoute": "N",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "C",
+      "toRoute": "Q",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "C",
+      "toRoute": "R",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "C",
+      "toRoute": "W",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "E",
+      "toRoute": "N",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "E",
+      "toRoute": "Q",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "E",
+      "toRoute": "R",
+      "minutes": 8
+    },
+    {
+      "from": "A27",
+      "to": "R16",
+      "fromRoute": "E",
+      "toRoute": "W",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "A27",
+      "fromRoute": "1",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "A27",
+      "fromRoute": "1",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "A27",
+      "fromRoute": "1",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "A27",
+      "fromRoute": "2",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "A27",
+      "fromRoute": "2",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "A27",
+      "fromRoute": "2",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "A27",
+      "fromRoute": "3",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "A27",
+      "fromRoute": "3",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "A27",
+      "fromRoute": "3",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "127",
+      "to": "127",
+      "fromRoute": "1",
+      "toRoute": "2",
+      "minutes": 3
+    },
+    {
+      "from": "127",
+      "to": "127",
+      "fromRoute": "1",
+      "toRoute": "3",
+      "minutes": 3
+    },
+    {
+      "from": "127",
+      "to": "127",
+      "fromRoute": "2",
+      "toRoute": "1",
+      "minutes": 3
+    },
+    {
+      "from": "127",
+      "to": "127",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 3
+    },
+    {
+      "from": "127",
+      "to": "127",
+      "fromRoute": "3",
+      "toRoute": "1",
+      "minutes": 3
+    },
+    {
+      "from": "127",
+      "to": "127",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 3
+    },
+    {
+      "from": "127",
+      "to": "725",
+      "fromRoute": "1",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "725",
+      "fromRoute": "1",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "725",
+      "fromRoute": "2",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "725",
+      "fromRoute": "2",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "725",
+      "fromRoute": "3",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "725",
+      "fromRoute": "3",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "902",
+      "fromRoute": "1",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "902",
+      "fromRoute": "2",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "902",
+      "fromRoute": "3",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "1",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "1",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "1",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "1",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "2",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "2",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "2",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "2",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "3",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "3",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "3",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "127",
+      "to": "R16",
+      "fromRoute": "3",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "A27",
+      "fromRoute": "7",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "A27",
+      "fromRoute": "7",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "A27",
+      "fromRoute": "7",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "A27",
+      "fromRoute": "7X",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "A27",
+      "fromRoute": "7X",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "A27",
+      "fromRoute": "7X",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "127",
+      "fromRoute": "7",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "127",
+      "fromRoute": "7",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "127",
+      "fromRoute": "7",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "127",
+      "fromRoute": "7X",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "127",
+      "fromRoute": "7X",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "127",
+      "fromRoute": "7X",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "725",
+      "fromRoute": "7",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "725",
+      "fromRoute": "7X",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "902",
+      "fromRoute": "7",
+      "toRoute": "GS",
+      "minutes": 8
+    },
+    {
+      "from": "725",
+      "to": "902",
+      "fromRoute": "7X",
+      "toRoute": "GS",
+      "minutes": 8
+    },
+    {
+      "from": "725",
+      "to": "R16",
+      "fromRoute": "7",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "R16",
+      "fromRoute": "7",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "R16",
+      "fromRoute": "7",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "R16",
+      "fromRoute": "7",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "R16",
+      "fromRoute": "7X",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "R16",
+      "fromRoute": "7X",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "R16",
+      "fromRoute": "7X",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "725",
+      "to": "R16",
+      "fromRoute": "7X",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "902",
+      "to": "A27",
+      "fromRoute": "GS",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "902",
+      "to": "A27",
+      "fromRoute": "GS",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "902",
+      "to": "A27",
+      "fromRoute": "GS",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "902",
+      "to": "127",
+      "fromRoute": "GS",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "902",
+      "to": "127",
+      "fromRoute": "GS",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "902",
+      "to": "127",
+      "fromRoute": "GS",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "902",
+      "to": "725",
+      "fromRoute": "GS",
+      "toRoute": "7",
+      "minutes": 8
+    },
+    {
+      "from": "902",
+      "to": "725",
+      "fromRoute": "GS",
+      "toRoute": "7X",
+      "minutes": 8
+    },
+    {
+      "from": "902",
+      "to": "R16",
+      "fromRoute": "GS",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "902",
+      "to": "R16",
+      "fromRoute": "GS",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "902",
+      "to": "R16",
+      "fromRoute": "GS",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "902",
+      "to": "R16",
+      "fromRoute": "GS",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "N",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "N",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "N",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "Q",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "Q",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "Q",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "R",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "R",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "R",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "W",
+      "toRoute": "A",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "W",
+      "toRoute": "C",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "A27",
+      "fromRoute": "W",
+      "toRoute": "E",
+      "minutes": 8
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "N",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "N",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "N",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "Q",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "Q",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "Q",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "R",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "R",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "R",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "W",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "W",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "127",
+      "fromRoute": "W",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "725",
+      "fromRoute": "N",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "725",
+      "fromRoute": "N",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "725",
+      "fromRoute": "Q",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "725",
+      "fromRoute": "Q",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "725",
+      "fromRoute": "R",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "725",
+      "fromRoute": "R",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "725",
+      "fromRoute": "W",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "725",
+      "fromRoute": "W",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "902",
+      "fromRoute": "N",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "902",
+      "fromRoute": "Q",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "902",
+      "fromRoute": "R",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "902",
+      "fromRoute": "W",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "N",
+      "toRoute": "Q",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "N",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "N",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "Q",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "Q",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "Q",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "R",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "R",
+      "toRoute": "Q",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "R",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "W",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "W",
+      "toRoute": "Q",
+      "minutes": 3
+    },
+    {
+      "from": "R16",
+      "to": "R16",
+      "fromRoute": "W",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "B",
+      "toRoute": "D",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "B",
+      "toRoute": "F",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "B",
+      "toRoute": "M",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "D",
+      "toRoute": "B",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "D",
+      "toRoute": "F",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "D",
+      "toRoute": "M",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "F",
+      "toRoute": "B",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "F",
+      "toRoute": "D",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "F",
+      "toRoute": "M",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "M",
+      "toRoute": "B",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "M",
+      "toRoute": "D",
+      "minutes": 8
+    },
+    {
+      "from": "D15",
+      "to": "D15",
+      "fromRoute": "M",
+      "toRoute": "F",
+      "minutes": 8
+    },
+    {
+      "from": "630",
+      "to": "630",
+      "fromRoute": "6",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "630",
+      "to": "630",
+      "fromRoute": "6X",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "630",
+      "to": "F11",
+      "fromRoute": "6",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "630",
+      "to": "F11",
+      "fromRoute": "6",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "630",
+      "to": "F11",
+      "fromRoute": "6X",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "630",
+      "to": "F11",
+      "fromRoute": "6X",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "F11",
+      "to": "630",
+      "fromRoute": "E",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "F11",
+      "to": "630",
+      "fromRoute": "E",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "F11",
+      "to": "630",
+      "fromRoute": "F",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "F11",
+      "to": "630",
+      "fromRoute": "F",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "F11",
+      "to": "F11",
+      "fromRoute": "E",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "F11",
+      "to": "F11",
+      "fromRoute": "F",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "N",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "N",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "N",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "Q",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "Q",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "Q",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "R",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "R",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "R",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "W",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "W",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "R14",
+      "to": "R14",
+      "fromRoute": "W",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "125",
+      "to": "A24",
+      "fromRoute": "1",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "125",
+      "to": "A24",
+      "fromRoute": "1",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "125",
+      "to": "A24",
+      "fromRoute": "1",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "125",
+      "to": "A24",
+      "fromRoute": "1",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "A24",
+      "to": "125",
+      "fromRoute": "A",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "A24",
+      "to": "125",
+      "fromRoute": "B",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "A24",
+      "to": "125",
+      "fromRoute": "C",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "A24",
+      "to": "125",
+      "fromRoute": "D",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "A",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "A",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "A",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "B",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "B",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "B",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "C",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "C",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "C",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "D",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "D",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "A24",
+      "to": "A24",
+      "fromRoute": "D",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "628",
+      "to": "628",
+      "fromRoute": "6",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "628",
+      "to": "628",
+      "fromRoute": "6X",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "123",
+      "to": "123",
+      "fromRoute": "1",
+      "toRoute": "2",
+      "minutes": 3
+    },
+    {
+      "from": "123",
+      "to": "123",
+      "fromRoute": "1",
+      "toRoute": "3",
+      "minutes": 3
+    },
+    {
+      "from": "123",
+      "to": "123",
+      "fromRoute": "2",
+      "toRoute": "1",
+      "minutes": 3
+    },
+    {
+      "from": "123",
+      "to": "123",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 3
+    },
+    {
+      "from": "123",
+      "to": "123",
+      "fromRoute": "3",
+      "toRoute": "1",
+      "minutes": 3
+    },
+    {
+      "from": "123",
+      "to": "123",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 3
+    },
+    {
+      "from": "120",
+      "to": "120",
+      "fromRoute": "1",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "120",
+      "to": "120",
+      "fromRoute": "1",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "120",
+      "to": "120",
+      "fromRoute": "2",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "120",
+      "to": "120",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "120",
+      "to": "120",
+      "fromRoute": "3",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "120",
+      "to": "120",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "R03",
+      "to": "R03",
+      "fromRoute": "N",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R03",
+      "to": "R03",
+      "fromRoute": "W",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "2",
+      "toRoute": "4",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "2",
+      "toRoute": "5",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "3",
+      "toRoute": "4",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "3",
+      "toRoute": "5",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "4",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "4",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "4",
+      "toRoute": "5",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "5",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "5",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "235",
+      "fromRoute": "5",
+      "toRoute": "4",
+      "minutes": 8
+    },
+    {
+      "from": "235",
+      "to": "D24",
+      "fromRoute": "2",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "D24",
+      "fromRoute": "2",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "D24",
+      "fromRoute": "3",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "D24",
+      "fromRoute": "3",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "D24",
+      "fromRoute": "4",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "D24",
+      "fromRoute": "4",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "D24",
+      "fromRoute": "5",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "D24",
+      "fromRoute": "5",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "2",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "2",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "2",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "3",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "3",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "3",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "4",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "4",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "4",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "5",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "5",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "235",
+      "to": "R31",
+      "fromRoute": "5",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "235",
+      "fromRoute": "B",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "235",
+      "fromRoute": "B",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "235",
+      "fromRoute": "B",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "235",
+      "fromRoute": "B",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "235",
+      "fromRoute": "Q",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "235",
+      "fromRoute": "Q",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "235",
+      "fromRoute": "Q",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "235",
+      "fromRoute": "Q",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "D24",
+      "fromRoute": "B",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "D24",
+      "fromRoute": "Q",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "D24",
+      "to": "R31",
+      "fromRoute": "B",
+      "toRoute": "D",
+      "minutes": 8
+    },
+    {
+      "from": "D24",
+      "to": "R31",
+      "fromRoute": "B",
+      "toRoute": "N",
+      "minutes": 8
+    },
+    {
+      "from": "D24",
+      "to": "R31",
+      "fromRoute": "B",
+      "toRoute": "R",
+      "minutes": 8
+    },
+    {
+      "from": "D24",
+      "to": "R31",
+      "fromRoute": "Q",
+      "toRoute": "D",
+      "minutes": 8
+    },
+    {
+      "from": "D24",
+      "to": "R31",
+      "fromRoute": "Q",
+      "toRoute": "N",
+      "minutes": 8
+    },
+    {
+      "from": "D24",
+      "to": "R31",
+      "fromRoute": "Q",
+      "toRoute": "R",
+      "minutes": 8
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "D",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "D",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "D",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "D",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "N",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "N",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "N",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "N",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "R",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "R",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "R",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "235",
+      "fromRoute": "R",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "R31",
+      "to": "D24",
+      "fromRoute": "D",
+      "toRoute": "B",
+      "minutes": 8
+    },
+    {
+      "from": "R31",
+      "to": "D24",
+      "fromRoute": "D",
+      "toRoute": "Q",
+      "minutes": 8
+    },
+    {
+      "from": "R31",
+      "to": "D24",
+      "fromRoute": "N",
+      "toRoute": "B",
+      "minutes": 8
+    },
+    {
+      "from": "R31",
+      "to": "D24",
+      "fromRoute": "N",
+      "toRoute": "Q",
+      "minutes": 8
+    },
+    {
+      "from": "R31",
+      "to": "D24",
+      "fromRoute": "R",
+      "toRoute": "B",
+      "minutes": 8
+    },
+    {
+      "from": "R31",
+      "to": "D24",
+      "fromRoute": "R",
+      "toRoute": "Q",
+      "minutes": 8
+    },
+    {
+      "from": "R31",
+      "to": "R31",
+      "fromRoute": "D",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "R31",
+      "to": "R31",
+      "fromRoute": "D",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "R31",
+      "to": "R31",
+      "fromRoute": "N",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "R31",
+      "to": "R31",
+      "fromRoute": "N",
+      "toRoute": "R",
+      "minutes": 3
+    },
+    {
+      "from": "R31",
+      "to": "R31",
+      "fromRoute": "R",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "R31",
+      "to": "R31",
+      "fromRoute": "R",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "637",
+      "to": "637",
+      "fromRoute": "6",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "637",
+      "to": "637",
+      "fromRoute": "6X",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "637",
+      "to": "D21",
+      "fromRoute": "6",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "637",
+      "to": "D21",
+      "fromRoute": "6",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "637",
+      "to": "D21",
+      "fromRoute": "6",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "637",
+      "to": "D21",
+      "fromRoute": "6",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "637",
+      "to": "D21",
+      "fromRoute": "6X",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "637",
+      "to": "D21",
+      "fromRoute": "6X",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "637",
+      "to": "D21",
+      "fromRoute": "6X",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "637",
+      "to": "D21",
+      "fromRoute": "6X",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "D21",
+      "to": "637",
+      "fromRoute": "B",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "D21",
+      "to": "637",
+      "fromRoute": "B",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "D21",
+      "to": "637",
+      "fromRoute": "D",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "D21",
+      "to": "637",
+      "fromRoute": "D",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "D21",
+      "to": "637",
+      "fromRoute": "F",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "D21",
+      "to": "637",
+      "fromRoute": "F",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "D21",
+      "to": "637",
+      "fromRoute": "M",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "D21",
+      "to": "637",
+      "fromRoute": "M",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "B",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "B",
+      "toRoute": "F",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "B",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "D",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "D",
+      "toRoute": "F",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "D",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "F",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "F",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "F",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "M",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "M",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "D21",
+      "to": "D21",
+      "fromRoute": "M",
+      "toRoute": "F",
+      "minutes": 3
+    },
+    {
+      "from": "232",
+      "to": "232",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "232",
+      "to": "232",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "232",
+      "to": "423",
+      "fromRoute": "2",
+      "toRoute": "4",
+      "minutes": 8
+    },
+    {
+      "from": "232",
+      "to": "423",
+      "fromRoute": "2",
+      "toRoute": "5",
+      "minutes": 8
+    },
+    {
+      "from": "232",
+      "to": "423",
+      "fromRoute": "3",
+      "toRoute": "4",
+      "minutes": 8
+    },
+    {
+      "from": "232",
+      "to": "423",
+      "fromRoute": "3",
+      "toRoute": "5",
+      "minutes": 8
+    },
+    {
+      "from": "423",
+      "to": "232",
+      "fromRoute": "4",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "423",
+      "to": "232",
+      "fromRoute": "4",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "423",
+      "to": "232",
+      "fromRoute": "5",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "423",
+      "to": "232",
+      "fromRoute": "5",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "423",
+      "to": "423",
+      "fromRoute": "4",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "423",
+      "to": "423",
+      "fromRoute": "5",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "420",
+      "to": "420",
+      "fromRoute": "4",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "420",
+      "to": "420",
+      "fromRoute": "5",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "4",
+      "toRoute": "5",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "4",
+      "toRoute": "6",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "4",
+      "toRoute": "6X",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "5",
+      "toRoute": "4",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "5",
+      "toRoute": "6",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "5",
+      "toRoute": "6X",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "6",
+      "toRoute": "4",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "6",
+      "toRoute": "5",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "6",
+      "toRoute": "6X",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "6X",
+      "toRoute": "4",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "6X",
+      "toRoute": "5",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "640",
+      "fromRoute": "6X",
+      "toRoute": "6",
+      "minutes": 3
+    },
+    {
+      "from": "640",
+      "to": "M21",
+      "fromRoute": "4",
+      "toRoute": "J",
+      "minutes": 6
+    },
+    {
+      "from": "640",
+      "to": "M21",
+      "fromRoute": "5",
+      "toRoute": "J",
+      "minutes": 6
+    },
+    {
+      "from": "640",
+      "to": "M21",
+      "fromRoute": "6",
+      "toRoute": "J",
+      "minutes": 6
+    },
+    {
+      "from": "640",
+      "to": "M21",
+      "fromRoute": "6X",
+      "toRoute": "J",
+      "minutes": 6
+    },
+    {
+      "from": "M21",
+      "to": "640",
+      "fromRoute": "J",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "M21",
+      "to": "640",
+      "fromRoute": "J",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "M21",
+      "to": "640",
+      "fromRoute": "J",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "M21",
+      "to": "640",
+      "fromRoute": "J",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "639",
+      "to": "639",
+      "fromRoute": "6",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "639",
+      "to": "639",
+      "fromRoute": "6X",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "137",
+      "to": "137",
+      "fromRoute": "1",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "137",
+      "to": "137",
+      "fromRoute": "1",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "137",
+      "to": "137",
+      "fromRoute": "2",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "137",
+      "to": "137",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "137",
+      "to": "137",
+      "fromRoute": "3",
+      "toRoute": "1",
+      "minutes": 6
+    },
+    {
+      "from": "137",
+      "to": "137",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "R25",
+      "to": "R25",
+      "fromRoute": "R",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "R25",
+      "to": "R25",
+      "fromRoute": "W",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "R25",
+      "to": "E01",
+      "fromRoute": "R",
+      "toRoute": "E",
+      "minutes": 7
+    },
+    {
+      "from": "R25",
+      "to": "E01",
+      "fromRoute": "W",
+      "toRoute": "E",
+      "minutes": 7
+    },
+    {
+      "from": "E01",
+      "to": "R25",
+      "fromRoute": "E",
+      "toRoute": "R",
+      "minutes": 7
+    },
+    {
+      "from": "E01",
+      "to": "R25",
+      "fromRoute": "E",
+      "toRoute": "W",
+      "minutes": 7
+    },
+    {
+      "from": "719",
+      "to": "719",
+      "fromRoute": "7",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "719",
+      "to": "719",
+      "fromRoute": "7X",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "719",
+      "to": "G22",
+      "fromRoute": "7",
+      "toRoute": "G",
+      "minutes": 6
+    },
+    {
+      "from": "719",
+      "to": "G22",
+      "fromRoute": "7X",
+      "toRoute": "G",
+      "minutes": 6
+    },
+    {
+      "from": "G22",
+      "to": "719",
+      "fromRoute": "G",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "G22",
+      "to": "719",
+      "fromRoute": "G",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "R30",
+      "to": "R30",
+      "fromRoute": "B",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "R30",
+      "to": "R30",
+      "fromRoute": "B",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "R30",
+      "to": "R30",
+      "fromRoute": "Q",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "R30",
+      "to": "R30",
+      "fromRoute": "Q",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "R30",
+      "to": "R30",
+      "fromRoute": "R",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "R30",
+      "to": "R30",
+      "fromRoute": "R",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "M12",
+      "to": "M12",
+      "fromRoute": "J",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "M12",
+      "to": "M12",
+      "fromRoute": "M",
+      "toRoute": "J",
+      "minutes": 6
+    },
+    {
+      "from": "229",
+      "to": "229",
+      "fromRoute": "2",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "229",
+      "to": "229",
+      "fromRoute": "3",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "229",
+      "to": "418",
+      "fromRoute": "2",
+      "toRoute": "4",
+      "minutes": 8
+    },
+    {
+      "from": "229",
+      "to": "418",
+      "fromRoute": "2",
+      "toRoute": "5",
+      "minutes": 8
+    },
+    {
+      "from": "229",
+      "to": "418",
+      "fromRoute": "3",
+      "toRoute": "4",
+      "minutes": 8
+    },
+    {
+      "from": "229",
+      "to": "418",
+      "fromRoute": "3",
+      "toRoute": "5",
+      "minutes": 8
+    },
+    {
+      "from": "229",
+      "to": "A38",
+      "fromRoute": "2",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "229",
+      "to": "A38",
+      "fromRoute": "2",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "229",
+      "to": "A38",
+      "fromRoute": "3",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "229",
+      "to": "A38",
+      "fromRoute": "3",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "229",
+      "to": "M22",
+      "fromRoute": "2",
+      "toRoute": "J",
+      "minutes": 8
+    },
+    {
+      "from": "229",
+      "to": "M22",
+      "fromRoute": "3",
+      "toRoute": "J",
+      "minutes": 8
+    },
+    {
+      "from": "418",
+      "to": "229",
+      "fromRoute": "4",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "418",
+      "to": "229",
+      "fromRoute": "4",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "418",
+      "to": "229",
+      "fromRoute": "5",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "418",
+      "to": "229",
+      "fromRoute": "5",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "418",
+      "to": "418",
+      "fromRoute": "4",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "418",
+      "to": "418",
+      "fromRoute": "5",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "418",
+      "to": "A38",
+      "fromRoute": "4",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "418",
+      "to": "A38",
+      "fromRoute": "4",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "418",
+      "to": "A38",
+      "fromRoute": "5",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "418",
+      "to": "A38",
+      "fromRoute": "5",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "418",
+      "to": "M22",
+      "fromRoute": "4",
+      "toRoute": "J",
+      "minutes": 8
+    },
+    {
+      "from": "418",
+      "to": "M22",
+      "fromRoute": "5",
+      "toRoute": "J",
+      "minutes": 8
+    },
+    {
+      "from": "A38",
+      "to": "229",
+      "fromRoute": "A",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "229",
+      "fromRoute": "A",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "229",
+      "fromRoute": "C",
+      "toRoute": "2",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "229",
+      "fromRoute": "C",
+      "toRoute": "3",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "418",
+      "fromRoute": "A",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "418",
+      "fromRoute": "A",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "418",
+      "fromRoute": "C",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "418",
+      "fromRoute": "C",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "A38",
+      "fromRoute": "A",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "A38",
+      "fromRoute": "C",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "M22",
+      "fromRoute": "A",
+      "toRoute": "J",
+      "minutes": 6
+    },
+    {
+      "from": "A38",
+      "to": "M22",
+      "fromRoute": "C",
+      "toRoute": "J",
+      "minutes": 6
+    },
+    {
+      "from": "M22",
+      "to": "229",
+      "fromRoute": "J",
+      "toRoute": "2",
+      "minutes": 8
+    },
+    {
+      "from": "M22",
+      "to": "229",
+      "fromRoute": "J",
+      "toRoute": "3",
+      "minutes": 8
+    },
+    {
+      "from": "M22",
+      "to": "418",
+      "fromRoute": "J",
+      "toRoute": "4",
+      "minutes": 8
+    },
+    {
+      "from": "M22",
+      "to": "418",
+      "fromRoute": "J",
+      "toRoute": "5",
+      "minutes": 8
+    },
+    {
+      "from": "M22",
+      "to": "A38",
+      "fromRoute": "J",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "M22",
+      "to": "A38",
+      "fromRoute": "J",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "4",
+      "toRoute": "5",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "4",
+      "toRoute": "6",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "4",
+      "toRoute": "6X",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "5",
+      "toRoute": "4",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "5",
+      "toRoute": "6",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "5",
+      "toRoute": "6X",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "6",
+      "toRoute": "4",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "6",
+      "toRoute": "5",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "6",
+      "toRoute": "6X",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "6X",
+      "toRoute": "4",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "6X",
+      "toRoute": "5",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "631",
+      "fromRoute": "6X",
+      "toRoute": "6",
+      "minutes": 3
+    },
+    {
+      "from": "631",
+      "to": "723",
+      "fromRoute": "4",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "723",
+      "fromRoute": "4",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "723",
+      "fromRoute": "5",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "723",
+      "fromRoute": "5",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "723",
+      "fromRoute": "6",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "723",
+      "fromRoute": "6",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "723",
+      "fromRoute": "6X",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "723",
+      "fromRoute": "6X",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "901",
+      "fromRoute": "4",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "901",
+      "fromRoute": "5",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "901",
+      "fromRoute": "6",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "631",
+      "to": "901",
+      "fromRoute": "6X",
+      "toRoute": "GS",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "631",
+      "fromRoute": "7",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "631",
+      "fromRoute": "7",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "631",
+      "fromRoute": "7",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "631",
+      "fromRoute": "7",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "631",
+      "fromRoute": "7X",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "631",
+      "fromRoute": "7X",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "631",
+      "fromRoute": "7X",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "631",
+      "fromRoute": "7X",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "723",
+      "fromRoute": "7",
+      "toRoute": "7X",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "723",
+      "fromRoute": "7X",
+      "toRoute": "7",
+      "minutes": 6
+    },
+    {
+      "from": "723",
+      "to": "901",
+      "fromRoute": "7",
+      "toRoute": "GS",
+      "minutes": 8
+    },
+    {
+      "from": "723",
+      "to": "901",
+      "fromRoute": "7X",
+      "toRoute": "GS",
+      "minutes": 8
+    },
+    {
+      "from": "901",
+      "to": "631",
+      "fromRoute": "GS",
+      "toRoute": "4",
+      "minutes": 6
+    },
+    {
+      "from": "901",
+      "to": "631",
+      "fromRoute": "GS",
+      "toRoute": "5",
+      "minutes": 6
+    },
+    {
+      "from": "901",
+      "to": "631",
+      "fromRoute": "GS",
+      "toRoute": "6",
+      "minutes": 6
+    },
+    {
+      "from": "901",
+      "to": "631",
+      "fromRoute": "GS",
+      "toRoute": "6X",
+      "minutes": 6
+    },
+    {
+      "from": "901",
+      "to": "723",
+      "fromRoute": "GS",
+      "toRoute": "7",
+      "minutes": 8
+    },
+    {
+      "from": "901",
+      "to": "723",
+      "fromRoute": "GS",
+      "toRoute": "7X",
+      "minutes": 8
+    },
+    {
+      "from": "A41",
+      "to": "A41",
+      "fromRoute": "A",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "A41",
+      "to": "A41",
+      "fromRoute": "A",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "A41",
+      "to": "A41",
+      "fromRoute": "C",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "A41",
+      "to": "A41",
+      "fromRoute": "C",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "A41",
+      "to": "A41",
+      "fromRoute": "F",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "A41",
+      "to": "A41",
+      "fromRoute": "F",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "A41",
+      "to": "R29",
+      "fromRoute": "A",
+      "toRoute": "R",
+      "minutes": 4.5
+    },
+    {
+      "from": "A41",
+      "to": "R29",
+      "fromRoute": "C",
+      "toRoute": "R",
+      "minutes": 4.5
+    },
+    {
+      "from": "A41",
+      "to": "R29",
+      "fromRoute": "F",
+      "toRoute": "R",
+      "minutes": 4.5
+    },
+    {
+      "from": "R29",
+      "to": "A41",
+      "fromRoute": "R",
+      "toRoute": "A",
+      "minutes": 4.5
+    },
+    {
+      "from": "R29",
+      "to": "A41",
+      "fromRoute": "R",
+      "toRoute": "C",
+      "minutes": 4.5
+    },
+    {
+      "from": "R29",
+      "to": "A41",
+      "fromRoute": "R",
+      "toRoute": "F",
+      "minutes": 4.5
+    },
+    {
+      "from": "B08",
+      "to": "B08",
+      "fromRoute": "M",
+      "toRoute": "Q",
+      "minutes": 6
+    },
+    {
+      "from": "B08",
+      "to": "B08",
+      "fromRoute": "Q",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "L10",
+      "to": "G29",
+      "fromRoute": "L",
+      "toRoute": "G",
+      "minutes": 6
+    },
+    {
+      "from": "G29",
+      "to": "L10",
+      "fromRoute": "G",
+      "toRoute": "L",
+      "minutes": 6
+    },
+    {
+      "from": "M16",
+      "to": "M16",
+      "fromRoute": "J",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "M16",
+      "to": "M16",
+      "fromRoute": "M",
+      "toRoute": "J",
+      "minutes": 3
+    },
+    {
+      "from": "G21",
+      "to": "G21",
+      "fromRoute": "E",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "G21",
+      "to": "G21",
+      "fromRoute": "E",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "G21",
+      "to": "G21",
+      "fromRoute": "F",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "G21",
+      "to": "G21",
+      "fromRoute": "F",
+      "toRoute": "R",
+      "minutes": 6
+    },
+    {
+      "from": "G21",
+      "to": "G21",
+      "fromRoute": "R",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "G21",
+      "to": "G21",
+      "fromRoute": "R",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "718",
+      "to": "718",
+      "fromRoute": "7",
+      "toRoute": "7X",
+      "minutes": 3
+    },
+    {
+      "from": "718",
+      "to": "718",
+      "fromRoute": "7X",
+      "toRoute": "7",
+      "minutes": 3
+    },
+    {
+      "from": "718",
+      "to": "R09",
+      "fromRoute": "7",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "718",
+      "to": "R09",
+      "fromRoute": "7",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "718",
+      "to": "R09",
+      "fromRoute": "7X",
+      "toRoute": "N",
+      "minutes": 3
+    },
+    {
+      "from": "718",
+      "to": "R09",
+      "fromRoute": "7X",
+      "toRoute": "W",
+      "minutes": 3
+    },
+    {
+      "from": "R09",
+      "to": "718",
+      "fromRoute": "N",
+      "toRoute": "7",
+      "minutes": 3
+    },
+    {
+      "from": "R09",
+      "to": "718",
+      "fromRoute": "N",
+      "toRoute": "7X",
+      "minutes": 3
+    },
+    {
+      "from": "R09",
+      "to": "718",
+      "fromRoute": "W",
+      "toRoute": "7",
+      "minutes": 3
+    },
+    {
+      "from": "R09",
+      "to": "718",
+      "fromRoute": "W",
+      "toRoute": "7X",
+      "minutes": 3
+    },
+    {
+      "from": "R09",
+      "to": "R09",
+      "fromRoute": "N",
+      "toRoute": "W",
+      "minutes": 6
+    },
+    {
+      "from": "R09",
+      "to": "R09",
+      "fromRoute": "W",
+      "toRoute": "N",
+      "minutes": 6
+    },
+    {
+      "from": "A48",
+      "to": "A48",
+      "fromRoute": "A",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A48",
+      "to": "A48",
+      "fromRoute": "C",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A32",
+      "to": "A32",
+      "fromRoute": "A",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A32",
+      "to": "A32",
+      "fromRoute": "A",
+      "toRoute": "E",
+      "minutes": 3
+    },
+    {
+      "from": "A32",
+      "to": "A32",
+      "fromRoute": "C",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A32",
+      "to": "A32",
+      "fromRoute": "C",
+      "toRoute": "E",
+      "minutes": 3
+    },
+    {
+      "from": "A32",
+      "to": "A32",
+      "fromRoute": "E",
+      "toRoute": "A",
+      "minutes": 3
+    },
+    {
+      "from": "A32",
+      "to": "A32",
+      "fromRoute": "E",
+      "toRoute": "C",
+      "minutes": 3
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "A",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "A",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "A",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "A",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "C",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "C",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "C",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "C",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "E",
+      "toRoute": "B",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "E",
+      "toRoute": "D",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "E",
+      "toRoute": "F",
+      "minutes": 6
+    },
+    {
+      "from": "A32",
+      "to": "D20",
+      "fromRoute": "E",
+      "toRoute": "M",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "B",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "B",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "B",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "D",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "D",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "D",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "F",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "F",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "F",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "M",
+      "toRoute": "A",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "M",
+      "toRoute": "C",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "A32",
+      "fromRoute": "M",
+      "toRoute": "E",
+      "minutes": 6
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "B",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "B",
+      "toRoute": "F",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "B",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "D",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "D",
+      "toRoute": "F",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "D",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "F",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "F",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "F",
+      "toRoute": "M",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "M",
+      "toRoute": "B",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "M",
+      "toRoute": "D",
+      "minutes": 3
+    },
+    {
+      "from": "D20",
+      "to": "D20",
+      "fromRoute": "M",
+      "toRoute": "F",
+      "minutes": 3
+    }
+  ],
+  "knownExternalStopIds": [
+    "101",
+    "103",
+    "104",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "116",
+    "117",
+    "118",
+    "119",
+    "121",
+    "122",
+    "126",
+    "129",
+    "130",
+    "131",
+    "133",
+    "134",
+    "135",
+    "136",
+    "139",
+    "201",
+    "204",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "215",
+    "216",
+    "217",
+    "218",
+    "219",
+    "220",
+    "225",
+    "226",
+    "227",
+    "228",
+    "230",
+    "231",
+    "233",
+    "234",
+    "236",
+    "237",
+    "238",
+    "239",
+    "241",
+    "242",
+    "243",
+    "244",
+    "245",
+    "246",
+    "247",
+    "248",
+    "249",
+    "250",
+    "251",
+    "252",
+    "253",
+    "254",
+    "255",
+    "256",
+    "257",
+    "302",
+    "401",
+    "402",
+    "405",
+    "406",
+    "407",
+    "408",
+    "409",
+    "410",
+    "411",
+    "412",
+    "413",
+    "416",
+    "419",
+    "501",
+    "502",
+    "503",
+    "504",
+    "505",
+    "601",
+    "602",
+    "603",
+    "604",
+    "606",
+    "607",
+    "608",
+    "609",
+    "610",
+    "611",
+    "612",
+    "613",
+    "614",
+    "615",
+    "616",
+    "617",
+    "618",
+    "619",
+    "622",
+    "623",
+    "624",
+    "625",
+    "626",
+    "627",
+    "629",
+    "632",
+    "633",
+    "635",
+    "636",
+    "638",
+    "701",
+    "702",
+    "705",
+    "706",
+    "707",
+    "708",
+    "709",
+    "710",
+    "711",
+    "712",
+    "713",
+    "714",
+    "715",
+    "716",
+    "720",
+    "721",
+    "724",
+    "A02",
+    "A03",
+    "A05",
+    "A06",
+    "A07",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A14",
+    "A16",
+    "A17",
+    "A18",
+    "A19",
+    "A20",
+    "A21",
+    "A22",
+    "A25",
+    "A30",
+    "A33",
+    "A34",
+    "A36",
+    "A40",
+    "A42",
+    "A43",
+    "A44",
+    "A46",
+    "A47",
+    "A49",
+    "A50",
+    "A51",
+    "A52",
+    "A53",
+    "A54",
+    "A55",
+    "A57",
+    "A59",
+    "A60",
+    "A61",
+    "A63",
+    "A64",
+    "A65",
+    "B12",
+    "B13",
+    "B14",
+    "B15",
+    "B16",
+    "B17",
+    "B18",
+    "B19",
+    "B20",
+    "B21",
+    "B22",
+    "B23",
+    "D01",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D12",
+    "D13",
+    "D14",
+    "D16",
+    "D18",
+    "D22",
+    "D25",
+    "D26",
+    "D27",
+    "D28",
+    "D29",
+    "D30",
+    "D31",
+    "D32",
+    "D33",
+    "D34",
+    "D35",
+    "D37",
+    "D38",
+    "D39",
+    "D40",
+    "D41",
+    "D42",
+    "D43",
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F09",
+    "F12",
+    "F14",
+    "F15",
+    "F16",
+    "F18",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F26",
+    "F27",
+    "F29",
+    "F30",
+    "F31",
+    "F32",
+    "F33",
+    "F34",
+    "F35",
+    "F36",
+    "F38",
+    "F39",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G16",
+    "G18",
+    "G19",
+    "G20",
+    "G24",
+    "G28",
+    "G30",
+    "G31",
+    "G32",
+    "G33",
+    "G34",
+    "G35",
+    "G36",
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "J12",
+    "J13",
+    "J14",
+    "J15",
+    "J16",
+    "J17",
+    "J19",
+    "J20",
+    "J21",
+    "J22",
+    "J23",
+    "J24",
+    "J27",
+    "J28",
+    "J29",
+    "J30",
+    "J31",
+    "L05",
+    "L11",
+    "L13",
+    "L14",
+    "L15",
+    "L16",
+    "L17",
+    "L19",
+    "L20",
+    "L21",
+    "L22",
+    "L24",
+    "L25",
+    "L26",
+    "L27",
+    "L28",
+    "L29",
+    "M01",
+    "M04",
+    "M05",
+    "M06",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M13",
+    "M14",
+    "M18",
+    "M19",
+    "M20",
+    "M23",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N09",
+    "N10",
+    "Q01",
+    "R01",
+    "R04",
+    "R05",
+    "R06",
+    "R08",
+    "R11",
+    "R13",
+    "R15",
+    "R18",
+    "R19",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R26",
+    "R27",
+    "R28",
+    "R32",
+    "R33",
+    "R34",
+    "R35",
+    "R36",
+    "R39",
+    "R40",
+    "R41",
+    "R42",
+    "R43",
+    "R44",
+    "R45",
+    "S03",
+    "S04",
+    "S09",
+    "S11",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29",
+    "S30",
+    "S31"
+  ]
+}

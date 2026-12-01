@@ -1,0 +1,105 @@
+{
+  "recordedAt": "2026-12-01T09:10:10.731Z",
+  "endpoints": {
+    "outages": {
+      "url": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fnyct_ene.json",
+      "status": 200,
+      "usedApiKey": false,
+      "count": 245,
+      "sampleKeys": [
+        "station",
+        "borough",
+        "trainno",
+        "equipment",
+        "equipmenttype",
+        "serving",
+        "ADA",
+        "outagedate",
+        "estimatedreturntoservice",
+        "reason",
+        "isupcomingoutage",
+        "ismaintenanceoutage"
+      ]
+    },
+    "equipments": {
+      "url": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fnyct_ene_equipments.json",
+      "status": 200,
+      "usedApiKey": false,
+      "count": 707,
+      "sampleKeys": [
+        "station",
+        "borough",
+        "trainno",
+        "equipmentno",
+        "equipmenttype",
+        "serving",
+        "ADA",
+        "isactive",
+        "nonNYCT",
+        "shortdescription",
+        "linesservedbyelevator",
+        "elevatorsgtfsstopid",
+        "elevatormrn",
+        "stationcomplexid",
+        "nextadanorth",
+        "nextadasouth",
+        "redundant",
+        "busconnections",
+        "alternativeroute"
+      ]
+    },
+    "stationsCsv": {
+      "url": "https://data.ny.gov/api/views/39hk-dx4f/rows.csv?accessType=DOWNLOAD",
+      "status": 200,
+      "rows": 496,
+      "header": "GTFS Stop ID,Station ID,Complex ID,Division,Line,Stop Name,Borough,CBD,Daytime Routes,Structure,GTFS Latitude,GTFS Longitude,North Direction Label,South Direction Label,ADA,ADA Northbound,ADA Southbound,ADA Notes,Georeference"
+    },
+    "gtfsSubwayZip": {
+      "url": "https://rrgtfsfeeds.s3.amazonaws.com/gtfs_subway.zip",
+      "status": 200,
+      "bytes": 5606305,
+      "files": [
+        {
+          "name": "agency.txt",
+          "size": 162
+        },
+        {
+          "name": "calendar.txt",
+          "size": 208
+        },
+        {
+          "name": "calendar_dates.txt",
+          "size": 219
+        },
+        {
+          "name": "feed_info.txt",
+          "size": 291
+        },
+        {
+          "name": "routes.txt",
+          "size": 10900
+        },
+        {
+          "name": "shapes.txt",
+          "size": 5055605
+        },
+        {
+          "name": "stop_times.txt",
+          "size": 36733358
+        },
+        {
+          "name": "stops.txt",
+          "size": 63365
+        },
+        {
+          "name": "transfers.txt",
+          "size": 8516
+        },
+        {
+          "name": "trips.txt",
+          "size": 1573410
+        }
+      ]
+    }
+  }
+}
